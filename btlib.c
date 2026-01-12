@@ -647,6 +647,33 @@ unsigned char hidadvert[40] = { 36,0,0,0,0x01,0x08,0x20,0x20,0x10,0x02,0x01,0x06
 0x04,0x08,0x48,0x49,0x44,0x03,0x02,0x12,0x18,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,
 0x00,0x00,0x00,0x00,0x00,0x00 };
 
+static void set_hid_advert_appearance_from_local(void)
+  {
+  int cticn;
+  struct cticdata *cp;
+
+  if((gpar.hidflag & 1) == 0)
+    return;
+
+  // Do not call localnode()/find_ctic_index() here: this helper is used inside init_blue()
+  // before check_init(2) marks initialization as complete.
+  for(cticn = 0 ; ctic(0,cticn)->type == CTIC_ACTIVE ; ++cticn)
+    {
+    cp = ctic(0,cticn);
+    if(cp->uuidtype == 2 && cp->uuid[0] == 0x2A && cp->uuid[1] == 0x01)
+      {
+      if(cp->size >= 2)
+        {
+        // Advertising Appearance AD type (0x19) uses little-endian.
+        hidadvert[14] = cp->value[0];
+        hidadvert[15] = cp->value[1];
+        }
+      return;
+      }
+    }
+
+  }
+
 unsigned char lerandadd[16] = { 10,0,0,0,0x01,0x05,0x20,6,0x11,0x22,0x33,0x44,0xAA,0xDC };
 
      // set advertising parmeters  [8]=type 0=connectable 3=non connectable, unidirected adv
@@ -2042,6 +2069,7 @@ int init_blue_ex(char *filename,int hcin)
       sendhci(leadparamx,0);
       statusok(0,leadparamx);
       NPRINT "Advertise as LE HID device\n");
+      set_hid_advert_appearance_from_local();
       sendhci(hidadvert,0);
       statusok(0,hidadvert);
       }
@@ -3821,6 +3849,8 @@ int le_server(int(*callback)(int clientnode,int operation,int cticn),int timerds
         {
         if((gpar.hidflag & 1) != 0)
           {  // HID wait for AUTO_PAIROK
+          // Proactively trigger LE pairing/bonding for HID clients (macOS often won't initiate it).
+          le_pair(dp->node,JUST_WORKS | BOND_NEW,0);
           NPRINT "Wait for pair...\n");  
           readhci(ndevice,IN_AUTOEND,0,gpar.leclientwait,0);
           n = findhci(IN_AUTOEND,ndevice,INS_POP);
@@ -8418,7 +8448,25 @@ void immediate(long long lookflag)
           
               
          if((gpar.hidflag & 1) != 0)
-           sp->cryptoflag |= CRY_AUTHOK | CRY_POKNOTEN;   // auth + send AUTO_PAIROK when notify enabled in leserver 
+           {
+           sp->cryptoflag |= CRY_AUTHOK | CRY_POKNOTEN;   // auth + send AUTO_PAIROK when notify enabled in leserver
+
+           // If CCCD was already enabled, no further notify-enable write will happen.
+           // In that case, signal AUTO_PAIROK immediately.
+           getout = 0;
+           for(j = 0 ; ctic(0,j)->type == CTIC_ACTIVE && getout == 0 ; ++j)
+             {
+             cp = ctic(0,j);
+             if(cp->notify != 0 && cp->uuidtype == 2 && cp->uuid[0] == 0x2A && cp->uuid[1] == 0x4D)
+               getout = 1;
+             }
+           if(getout != 0)
+             {
+             buf[0] = AUTO_PAIROK;
+             pushins(IN_AUTOEND,devicen,1,buf);
+             sp->cryptoflag &= ~CRY_POKNOTEN;
+             }
+           }
          else
            {
            if((sp->cryptoflag & CRY_PKEY) != 0)  // passkey for auth
@@ -13305,7 +13353,10 @@ void set_le_random_address(unsigned char *add)
       sendhci(leadvertx,0);
       }
     else
-      sendhci(hidadvert,0); 
+      {
+      set_hid_advert_appearance_from_local();
+      sendhci(hidadvert,0);
+      }
 
     if(flag != 0)
       mesh_on();

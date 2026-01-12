@@ -1,0 +1,1443 @@
+
+你说：
+mouse[10004]: @ RAW Open: mouse (privileged) version 2.22 {0x0003} 216.235575
+@ MGMT Event: Class Of Device Cha.. (0x0007) plen 3 {0x0002} [hci0] 216.235650
+Class: 0x000000
+Major class: Miscellaneous
+Minor class: 0x00
+@ MGMT Event: Class Of Device Cha.. (0x0007) plen 3 {0x0001} [hci0] 216.235650
+Class: 0x000000
+Major class: Miscellaneous
+Minor class: 0x00
+@ MGMT Event: New Settings (0x0006) plen 4 {0x0002} [hci0] 216.235658
+Current settings: 0x00000ad0
+Bondable
+Secure Simple Pairing
+BR/EDR
+Low Energy
+Secure Connections
+@ MGMT Event: New Settings (0x0006) plen 4 {0x0001} [hci0] 216.235658
+Current settings: 0x00000ad0
+Bondable
+Secure Simple Pairing
+BR/EDR
+Low Energy
+Secure Connections
+= Close Index: 88:A2:9E:3A:34:42 [hci0] 216.235673
+mouse[10004]: @ RAW Close: mouse {0x0003} 216.235680
+@ MGMT Event: Index Removed (0x0005) plen 0 {0x0002} [hci0] 216.735774
+@ MGMT Event: Index Removed (0x0005) plen 0 {0x0001} [hci0] 216.735774
+= Open Index: 88:A2:9E:3A:34:42 [hci0] 216.735794
+= Index Info: 88:A2:9E:3A:34:42 (Cypress Semiconductor) [hci0] 216.735796
+mouse[10004]: @ USER Open: mouse {0x0003} [hci0] 216.735801
+mouse[10004]: < HCI Command: Reset (0x03|0x0003) plen 0 #163 [hci0] 216.735826
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.737258
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.737380
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.737478
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.737677
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.737783
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.737980
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738084
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738238
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738455
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738481
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738494
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738505
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738515
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738526
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738536
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738546
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738557
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738567
+bluetoothd[5701]: = Endpoint unregistered: sender=:1.80 path=/Me.. 216.738577
+
+HCI Event: Command Complete (0x0e) plen 4 #164 [hci0] 216.738968
+Reset (0x03|0x0003) ncmd 1
+Status: Success (0x00)
+mouse[10004]: < HCI Command: Set.. (0x03|0x0001) plen 8 #165 [hci0] 216.740075
+Mask: 0x3dbff807fffbffff
+Inquiry Complete
+Inquiry Result
+Connection Complete
+Connection Request
+Disconnection Complete
+Authentication Complete
+Remote Name Request Complete
+Encryption Change
+Change Connection Link Key Complete
+Link Key Type Changed
+Read Remote Supported Features Complete
+Read Remote Version Information Complete
+QoS Setup Complete
+Command Complete
+Command Status
+Hardware Error
+Flush Occurred
+Role Change
+Mode Change
+Return Link Keys
+PIN Code Request
+Link Key Request
+Link Key Notification
+Loopback Command
+Data Buffer Overflow
+Max Slots Change
+Read Clock Offset Complete
+Connection Packet Type Changed
+QoS Violation
+Page Scan Mode Change
+Page Scan Repetition Mode Change
+Flow Specification Complete
+Inquiry Result with RSSI
+Read Remote Extended Features Complete
+Synchronous Connection Complete
+Synchronous Connection Changed
+Sniff Subrating
+Extended Inquiry Result
+Encryption Key Refresh Complete
+IO Capability Request
+IO Capability Request Reply
+User Confirmation Request
+User Passkey Request
+Remote OOB Data Request
+Simple Pairing Complete
+Link Supervision Timeout Changed
+Enhanced Flush Complete
+User Passkey Notification
+Keypress Notification
+Remote Host Supported Features Notification
+LE Meta
+HCI Event: Command Complete (0x0e) plen 4 #166 [hci0] 216.740346
+Set Event Mask (0x03|0x0001) ncmd 1
+Status: Success (0x00)
+mouse[10004]: < HCI Command: LE... (0x08|0x0001) plen 8 #167 [hci0] 216.741456
+Mask: 0x00000000000005ff
+LE Connection Complete
+LE Advertising Report
+LE Connection Update Complete
+LE Read Remote Used Features Complete
+LE Long Term Key Request
+LE Remote Connection Parameter Request
+LE Data Length Change
+LE Read Local P-256 Public Key Complete
+LE Generate DHKey Complete
+LE Direct Advertising Report
+HCI Event: Command Complete (0x0e) plen 4 #168 [hci0] 216.741723
+LE Set Event Mask (0x08|0x0001) ncmd 1
+Status: Success (0x00)
+mouse[10004]: < HCI Command: Wri.. (0x03|0x001a) plen 1 #169 [hci0] 216.742876
+Scan enable: Inquiry Scan + Page Scan (0x03)
+HCI Event: Command Complete (0x0e) plen 4 #170 [hci0] 216.743234
+Write Scan Enable (0x03|0x001a) ncmd 1
+Status: Success (0x00)
+mouse[10004]: < HCI Command: Wri.. (0x03|0x0016) plen 2 #171 [hci0] 216.744920
+Timeout: 10180.000 msec (0x3fa0)
+HCI Event: Command Complete (0x0e) plen 4 #172 [hci0] 216.745267
+Write Connection Accept Timeout (0x03|0x0016) ncmd 1
+Status: Success (0x00)
+bluetoothd[5701]: = Battery Provider Manager destroyed 216.746344
+mouse[10004]: < HCI Command: Wri.. (0x03|0x0018) plen 2 #173 [hci0] 216.746386
+Timeout: 10240.000 msec (0x4000)
+HCI Event: Command Complete (0x0e) plen 4 #174 [hci0] 216.746680
+Write Page Timeout (0x03|0x0018) ncmd 1
+Status: Success (0x00)
+mouse[10004]: < HCI Command: Rea.. (0x04|0x0002) plen 0 #175 [hci0] 216.747814
+HCI Event: Command Complete (0x0e) plen 68 #176 [hci0] 216.748379
+Read Local Supported Commands (0x04|0x0002) ncmd 1
+Status: Success (0x00)
+Commands: 204 entries
+Inquiry (Octet 0 - Bit 0)
+Inquiry Cancel (Octet 0 - Bit 1)
+Periodic Inquiry Mode (Octet 0 - Bit 2)
+Exit Periodic Inquiry Mode (Octet 0 - Bit 3)
+Create Connection (Octet 0 - Bit 4)
+Disconnect (Octet 0 - Bit 5)
+Add SCO Connection (Octet 0 - Bit 6)
+Create Connection Cancel (Octet 0 - Bit 7)
+Accept Connection Request (Octet 1 - Bit 0)
+Reject Connection Request (Octet 1 - Bit 1)
+Link Key Request Reply (Octet 1 - Bit 2)
+Link Key Request Negative Reply (Octet 1 - Bit 3)
+PIN Code Request Reply (Octet 1 - Bit 4)
+PIN Code Request Negative Reply (Octet 1 - Bit 5)
+Change Connection Packet Type (Octet 1 - Bit 6)
+Authentication Requested (Octet 1 - Bit 7)
+Set Connection Encryption (Octet 2 - Bit 0)
+Change Connection Link Key (Octet 2 - Bit 1)
+Temporary Link Key (Octet 2 - Bit 2)
+Remote Name Request (Octet 2 - Bit 3)
+Remote Name Request Cancel (Octet 2 - Bit 4)
+Read Remote Supported Features (Octet 2 - Bit 5)
+Read Remote Extended Features (Octet 2 - Bit 6)
+Read Remote Version Information (Octet 2 - Bit 7)
+Read Clock Offset (Octet 3 - Bit 0)
+Read LMP Handle (Octet 3 - Bit 1)
+Sniff Mode (Octet 4 - Bit 2)
+Exit Sniff Mode (Octet 4 - Bit 3)
+QoS Setup (Octet 4 - Bit 6)
+Role Discovery (Octet 4 - Bit 7)
+Switch Role (Octet 5 - Bit 0)
+Read Link Policy Settings (Octet 5 - Bit 1)
+Write Link Policy Settings (Octet 5 - Bit 2)
+Read Default Link Policy Settings (Octet 5 - Bit 3)
+Write Default Link Policy Settings (Octet 5 - Bit 4)
+Flow Specification (Octet 5 - Bit 5)
+Set Event Mask (Octet 5 - Bit 6)
+Reset (Octet 5 - Bit 7)
+Set Event Filter (Octet 6 - Bit 0)
+Flush (Octet 6 - Bit 1)
+Read PIN Type (Octet 6 - Bit 2)
+Write PIN Type (Octet 6 - Bit 3)
+Read Stored Link Key (Octet 6 - Bit 5)
+Write Stored Link Key (Octet 6 - Bit 6)
+Delete Stored Link Key (Octet 6 - Bit 7)
+Write Local Name (Octet 7 - Bit 0)
+Read Local Name (Octet 7 - Bit 1)
+Read Connection Accept Timeout (Octet 7 - Bit 2)
+Write Connection Accept Timeout (Octet 7 - Bit 3)
+Read Page Timeout (Octet 7 - Bit 4)
+Write Page Timeout (Octet 7 - Bit 5)
+Read Scan Enable (Octet 7 - Bit 6)
+Write Scan Enable (Octet 7 - Bit 7)
+Read Page Scan Activity (Octet 8 - Bit 0)
+Write Page Scan Activity (Octet 8 - Bit 1)
+Read Inquiry Scan Activity (Octet 8 - Bit 2)
+Write Inquiry Scan Activity (Octet 8 - Bit 3)
+Read Authentication Enable (Octet 8 - Bit 4)
+Write Authentication Enable (Octet 8 - Bit 5)
+Read Encryption Mode (Octet 8 - Bit 6)
+Write Encryption Mode (Octet 8 - Bit 7)
+Read Class of Device (Octet 9 - Bit 0)
+Write Class of Device (Octet 9 - Bit 1)
+Read Voice Setting (Octet 9 - Bit 2)
+Write Voice Setting (Octet 9 - Bit 3)
+Read Automatic Flush Timeout (Octet 9 - Bit 4)
+Write Automatic Flush Timeout (Octet 9 - Bit 5)
+Read Num Broadcast Retransmissions (Octet 9 - Bit 6)
+Write Num Broadcast Retransmissions (Octet 9 - Bit 7)
+Read Transmit Power Level (Octet 10 - Bit 2)
+Read Sync Flow Control Enable (Octet 10 - Bit 3)
+Set Controller To Host Flow Control (Octet 10 - Bit 5)
+Host Buffer Size (Octet 10 - Bit 6)
+Host Number of Completed Packets (Octet 10 - Bit 7)
+Read Link Supervision Timeout (Octet 11 - Bit 0)
+Write Link Supervision Timeout (Octet 11 - Bit 1)
+Read Number of Supported IAC (Octet 11 - Bit 2)
+Read Current IAC LAP (Octet 11 - Bit 3)
+Write Current IAC LAP (Octet 11 - Bit 4)
+Set AFH Host Channel Classification (Octet 12 - Bit 1)
+Read Inquiry Scan Type (Octet 12 - Bit 4)
+Write Inquiry Scan Type (Octet 12 - Bit 5)
+Read Inquiry Mode (Octet 12 - Bit 6)
+Write Inquiry Mode (Octet 12 - Bit 7)
+Read Page Scan Type (Octet 13 - Bit 0)
+Write Page Scan Type (Octet 13 - Bit 1)
+Read AFH Channel Assessment Mode (Octet 13 - Bit 2)
+Write AFH Channel Assessment Mode (Octet 13 - Bit 3)
+Read Local Version Information (Octet 14 - Bit 3)
+Read Local Supported Features (Octet 14 - Bit 5)
+Read Local Extended Features (Octet 14 - Bit 6)
+Read Buffer Size (Octet 14 - Bit 7)
+Read BD ADDR (Octet 15 - Bit 1)
+Read Failed Contact Counter (Octet 15 - Bit 2)
+Reset Failed Contact Counter (Octet 15 - Bit 3)
+Read Link Quality (Octet 15 - Bit 4)
+Read RSSI (Octet 15 - Bit 5)
+Read AFH Channel Map (Octet 15 - Bit 6)
+Read Clock (Octet 15 - Bit 7)
+Read Loopback Mode (Octet 16 - Bit 0)
+Write Loopback Mode (Octet 16 - Bit 1)
+Enable Device Under Test Mode (Octet 16 - Bit 2)
+Setup Synchronous Connection (Octet 16 - Bit 3)
+Accept Synchronous Connection Request (Octet 16 - Bit 4)
+Reject Synchronous Connection Request (Octet 16 - Bit 5)
+Read Extended Inquiry Response (Octet 17 - Bit 0)
+Write Extended Inquiry Response (Octet 17 - Bit 1)
+Refresh Encryption Key (Octet 17 - Bit 2)
+Sniff Subrating (Octet 17 - Bit 4)
+Read Simple Pairing Mode (Octet 17 - Bit 5)
+Write Simple Pairing Mode (Octet 17 - Bit 6)
+Read Local OOB Data (Octet 17 - Bit 7)
+Read Inquiry Response TX Power Level (Octet 18 - Bit 0)
+Write Inquiry Transmit Power Level (Octet 18 - Bit 1)
+Read Default Erroneous Data Reporting (Octet 18 - Bit 2)
+Write Default Erroneous Data Reporting (Octet 18 - Bit 3)
+IO Capability Request Reply (Octet 18 - Bit 7)
+User Confirmation Request Reply (Octet 19 - Bit 0)
+User Confirmation Request Neg Reply (Octet 19 - Bit 1)
+User Passkey Request Reply (Octet 19 - Bit 2)
+User Passkey Request Negative Reply (Octet 19 - Bit 3)
+Remote OOB Data Request Reply (Octet 19 - Bit 4)
+Write Simple Pairing Debug Mode (Octet 19 - Bit 5)
+Enhanced Flush (Octet 19 - Bit 6)
+Remote OOB Data Request Neg Reply (Octet 19 - Bit 7)
+Send Keypress Notification (Octet 20 - Bit 2)
+IO Capability Request Negative Reply (Octet 20 - Bit 3)
+Read Encryption Key Size (Octet 20 - Bit 4)
+Set Event Mask Page 2 (Octet 22 - Bit 2)
+Read Enhanced Transmit Power Level (Octet 24 - Bit 0)
+Read LE Host Supported (Octet 24 - Bit 5)
+Write LE Host Supported (Octet 24 - Bit 6)
+LE Set Event Mask (Octet 25 - Bit 0)
+LE Read Buffer Size (Octet 25 - Bit 1)
+LE Read Local Supported Features (Octet 25 - Bit 2)
+LE Set Random Address (Octet 25 - Bit 4)
+LE Set Advertising Parameters (Octet 25 - Bit 5)
+LE Read Advertising Channel TX Power (Octet 25 - Bit 6)
+LE Set Advertising Data (Octet 25 - Bit 7)
+LE Set Scan Response Data (Octet 26 - Bit 0)
+LE Set Advertise Enable (Octet 26 - Bit 1)
+LE Set Scan Parameters (Octet 26 - Bit 2)
+LE Set Scan Enable (Octet 26 - Bit 3)
+LE Create Connection (Octet 26 - Bit 4)
+LE Create Connection Cancel (Octet 26 - Bit 5)
+LE Read Accept List Size (Octet 26 - Bit 6)
+LE Clear Accept List (Octet 26 - Bit 7)
+LE Add Device To Accept List (Octet 27 - Bit 0)
+LE Remove Device From Accept List (Octet 27 - Bit 1)
+LE Connection Update (Octet 27 - Bit 2)
+LE Set Host Channel Classification (Octet 27 - Bit 3)
+LE Read Channel Map (Octet 27 - Bit 4)
+LE Read Remote Used Features (Octet 27 - Bit 5)
+LE Encrypt (Octet 27 - Bit 6)
+LE Rand (Octet 27 - Bit 7)
+LE Start Encryption (Octet 28 - Bit 0)
+LE Long Term Key Request Reply (Octet 28 - Bit 1)
+LE Long Term Key Request Neg Reply (Octet 28 - Bit 2)
+LE Read Supported States (Octet 28 - Bit 3)
+LE Receiver Test (Octet 28 - Bit 4)
+LE Transmitter Test (Octet 28 - Bit 5)
+LE Test End (Octet 28 - Bit 6)
+Enhanced Setup Synchronous Connection (Octet 29 - Bit 3)
+Enhanced Accept Synchronous Connection Request (Octet 29 - Bit 4)
+Read Local Supported Codecs (Octet 29 - Bit 5)
+Set MWS Channel Parameters (Octet 29 - Bit 6)
+Set External Frame Configuration (Octet 29 - Bit 7)
+Set MWS Signaling (Octet 30 - Bit 0)
+Set MWS Transport Layer (Octet 30 - Bit 1)
+Set MWS Scan Frequency Table (Octet 30 - Bit 2)
+Get MWS Transport Layer Configuration (Octet 30 - Bit 3)
+Set MWS Pattern Configuration (Octet 30 - Bit 4)
+Set Triggered Clock Capture (Octet 30 - Bit 5)
+Truncated Page (Octet 30 - Bit 6)
+Truncated Page Cancel (Octet 30 - Bit 7)
+Set Connectionless Peripheral Broadcast (Octet 31 - Bit 0)
+Set Connectionless Peripheral Broadcast Receive (Octet 31 - Bit 1)
+Start Synchronization Train (Octet 31 - Bit 2)
+Receive Synchronization Train (Octet 31 - Bit 3)
+Set Reserved LT_ADDR (Octet 31 - Bit 4)
+Delete Reserved LT_ADDR (Octet 31 - Bit 5)
+Set Connectionless Peripheral Broadcast Data (Octet 31 - Bit 6)
+Read Synchronization Train Parameters (Octet 31 - Bit 7)
+Write Synchronization Train Parameters (Octet 32 - Bit 0)
+Remote OOB Extended Data Request Reply (Octet 32 - Bit 1)
+Read Secure Connections Host Support (Octet 32 - Bit 2)
+Write Secure Connections Host Support (Octet 32 - Bit 3)
+Read Authenticated Payload Timeout (Octet 32 - Bit 4)
+Write Authenticated Payload Timeout (Octet 32 - Bit 5)
+Read Local OOB Extended Data (Octet 32 - Bit 6)
+Write Secure Connections Test Mode (Octet 32 - Bit 7)
+Read Extended Page Timeout (Octet 33 - Bit 0)
+Write Extended Page Timeout (Octet 33 - Bit 1)
+Read Extended Inquiry Length (Octet 33 - Bit 2)
+Write Extended Inquiry Length (Octet 33 - Bit 3)
+LE Remote Connection Parameter Request Reply (Octet 33 - Bit 4)
+LE Remote Connection Parameter Request Negative Reply (Octet 33 - Bit 5)
+LE Set Data Length (Octet 33 - Bit 6)
+LE Read Suggested Default Data Length (Octet 33 - Bit 7)
+LE Write Suggested Default Data Length (Octet 34 - Bit 0)
+LE Read Local P-256 Public Key (Octet 34 - Bit 1)
+LE Generate DHKey (Octet 34 - Bit 2)
+LE Read Maximum Data Length (Octet 35 - Bit 3)
+Read Local Simple Pairing Options (Octet 41 - Bit 3)
+mouse[10004]: < HCI Command: LE... (0x08|0x0018) plen 0 #177 [hci0] 216.753077
+HCI Event: Command Complete (0x0e) plen 12 #178 [hci0] 216.753482
+LE Rand (0x08|0x0018) ncmd 1
+Status: Success (0x00)
+Random number: 0xb6d6d3c39e499691
+mouse[10004]: < HCI Command: Rea.. (0x04|0x0009) plen 0 #179 [hci0] 216.754856
+HCI Event: Command Complete (0x0e) plen 10 #180 [hci0] 216.755246
+Read BD ADDR (0x04|0x0009) ncmd 1
+Status: Success (0x00)
+Address: 88:A2:9E:3A:34:42 (Raspberry Pi (Trading) Ltd)
+mouse[10004]: < HCI Command: LE... (0x08|0x0002) plen 0 #181 [hci0] 216.760590
+HCI Event: Command Complete (0x0e) plen 7 #182 [hci0] 216.760928
+LE Read Buffer Size (0x08|0x0002) ncmd 1
+Status: Success (0x00)
+Data packet length: 251
+Num data packets: 7
+mouse[10004]: < HCI Command: W.. (0x03|0x0013) plen 248 #183 [hci0] 216.762384
+Name: My Pi
+mouse[10004]: < HCI Command: LE... (0x08|0x0005) plen 6 #184 [hci0] 216.762444
+Address: C9:76:E6:2F:84:E3 (Static)
+HCI Event: Command Complete (0x0e) plen 4 #185 [hci0] 216.763590
+Write Local Name (0x03|0x0013) ncmd 1
+Status: Success (0x00)
+HCI Event: Command Complete (0x0e) plen 4 #186 [hci0] 216.763737
+LE Set Random Address (0x08|0x0005) ncmd 1
+Status: Success (0x00)
+mouse[10004]: < HCI Command: LE.. (0x08|0x0006) plen 15 #187 [hci0] 216.765868
+Min advertising interval: 320.000 msec (0x0200)
+Max advertising interval: 320.000 msec (0x0200)
+Type: Connectable undirected - ADV_IND (0x00)
+Own address type: Random (0x01)
+Direct address type: Public (0x00)
+Direct address: 00:00:00:00:00:00 (OUI 00-00-00)
+Channel map: 37, 38, 39 (0x07)
+Filter policy: Allow Scan Request from Any, Allow Connect Request from Any (0x00)
+HCI Event: Command Complete (0x0e) plen 4 #188 [hci0] 216.766244
+LE Set Advertising Parameters (0x08|0x0006) ncmd 1
+Status: Success (0x00)
+mouse[10004]: < HCI Command: LE.. (0x08|0x0008) plen 32 #189 [hci0] 216.767315
+Length: 16
+Flags: 0x06
+LE General Discoverable Mode
+BR/EDR Not Supported
+Appearance: Keyboard (0x03c1)
+Name (short): HID
+16-bit Service UUIDs (partial): 1 entry
+Human Interface Device (0x1812)
+HCI Event: Command Complete (0x0e) plen 4 #190 [hci0] 216.767702
+LE Set Advertising Data (0x08|0x0008) ncmd 1
+Status: Success (0x00)
+mouse[10004]: < HCI Command: LE... (0x08|0x0025) plen 0 #191 [hci0] 216.768793
+HCI Event: Command Status (0x0f) plen 4 #192 [hci0] 216.769044
+LE Read Local P-256 Public Key (0x08|0x0025) ncmd 1
+Status: Success (0x00)
+HCI Event: LE Meta Event (0x3e) plen 66 #193 [hci0] 216.814184
+LE Read Local P-256 Public Key Complete (0x08)
+Status: Success (0x00)
+Local P-256 public key:
+X[32]: 8dfb86d69c165dced53e7d848b7a9e3381fcdc3e7ed67c6475b1f2c03c1ca015
+Y[32]: 6698b07c8c48be27db0fa287b0dde5ea083adf47d9ca2ffad485144b0f99f6f8
+mouse[10004]: < HCI Command: LE... (0x08|0x0005) plen 6 #194 [hci0] 216.815281
+Address: D3:56:D6:74:33:05 (Static)
+mouse[10004]: < HCI Command: LE.. (0x08|0x0006) plen 15 #195 [hci0] 216.815285
+Min advertising interval: 320.000 msec (0x0200)
+Max advertising interval: 320.000 msec (0x0200)
+Type: Connectable undirected - ADV_IND (0x00)
+Own address type: Random (0x01)
+Direct address type: Public (0x00)
+Direct address: 00:00:00:00:00:00 (OUI 00-00-00)
+Channel map: 37, 38, 39 (0x07)
+Filter policy: Allow Scan Request from Any, Allow Connect Request from Any (0x00)
+mouse[10004]: < HCI Command: LE.. (0x08|0x0008) plen 32 #196 [hci0] 216.815286
+Length: 16
+Flags: 0x06
+LE General Discoverable Mode
+BR/EDR Not Supported
+Appearance: Keyboard (0x03c1)
+Name (short): HID
+16-bit Service UUIDs (partial): 1 entry
+Human Interface Device (0x1812)
+mouse[10004]: < HCI Command: LE... (0x08|0x000a) plen 1 #197 [hci0] 216.815287
+Advertising: Enabled (0x01)
+HCI Event: Command Complete (0x0e) plen 4 #198 [hci0] 216.815822
+LE Set Random Address (0x08|0x0005) ncmd 1
+Status: Success (0x00)
+HCI Event: Command Complete (0x0e) plen 4 #199 [hci0] 216.815973
+LE Set Advertising Parameters (0x08|0x0006) ncmd 1
+Status: Success (0x00)
+HCI Event: Command Complete (0x0e) plen 4 #200 [hci0] 216.816125
+LE Set Advertising Data (0x08|0x0008) ncmd 1
+Status: Success (0x00)
+HCI Event: Command Complete (0x0e) plen 4 #201 [hci0] 216.816378
+LE Set Advertise Enable (0x08|0x000a) ncmd 1
+Status: Success (0x00)
+HCI Event: LE Meta Event (0x3e) plen 19 #202 [hci0] 221.325346
+LE Connection Complete (0x01)
+Status: Success (0x00)
+Handle: 64
+Role: Peripheral (0x01)
+Peer address type: Random (0x01)
+Peer address: 66:84:65:8E:46:55 (Resolvable)
+Connection interval: 30.00 msec (0x0018)
+Connection latency: 0 (0x0000)
+Supervision timeout: 720 msec (0x0048)
+Central clock accuracy: 0x01
+btmon[9763]: @ RAW Open: btmon (privileged) version 2.22 {0x0004} 221.325456
+btmon[9763]: @ RAW Close: btmon {0x0004} 221.325460
+HCI Event: Vendor (0xff) plen 5 #203 [hci0] 221.325386
+55 00 00 40 00 U..@.
+mouse[10004]: < ACL Data TX: Handle.. flags 0x00 dlen 7 #204 [hci0] 221.325559
+ATT: Exchange MTU Request (0x02) len 2
+Client RX MTU: 244
+HCI Event: LE Meta Event (0x3e) plen 11 #205 [hci0] 221.558030
+LE Data Length Change (0x07)
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Max TX octets: 27
+Max TX time: 328
+Max RX octets: 251
+Max RX time: 2120
+mouse[10004]: < HCI Command: LE... (0x08|0x0022) plen 6 #206 [hci0] 221.558114
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+TX octets: 251
+TX time: 2048
+HCI Event: Command Complete (0x0e) plen 6 #207 [hci0] 221.558485
+LE Set Data Length (0x08|0x0022) ncmd 1
+Status: Success (0x00)
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+ACL Data RX: Handle 64 flags 0x02 dlen 7 #208 [hci0] 221.587592
+ATT: Exchange MTU Response (0x03) len 2
+Server RX MTU: 244
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #209 [hci0] 221.588195
+ATT: Read By Group Type Request (0x10) len 6
+Handle range: 0x0001-0xffff
+Attribute group type: Primary Service (0x2800)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 12 #210 [hci0] 221.590293
+ATT: Read By Group Type Response (0x11) len 7
+Attribute data length: 6
+Attribute group list: 1 entry
+Handle range: 0x0003-0x0007
+UUID: Generic Access Profile (0x1800)
+HCI Event: Number of Completed Packets (0x13) plen 5 #211 [hci0] 221.612760
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 1
+#204: len 7 (0 Kb/s)
+Latency: 287 msec (287-287 msec ~287 msec)
+HCI Event: LE Meta Event (0x3e) plen 11 #212 [hci0] 221.648005
+LE Data Length Change (0x07)
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Max TX octets: 242
+Max TX time: 2048
+Max RX octets: 251
+Max RX time: 2120
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #213 [hci0] 221.707641
+ATT: Read By Group Type Request (0x10) len 6
+Handle range: 0x0008-0xffff
+Attribute group type: Primary Service (0x2800)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 12 #214 [hci0] 221.707703
+ATT: Read By Group Type Response (0x11) len 7
+Attribute data length: 6
+Attribute group list: 1 entry
+Handle range: 0x0008-0x000a
+UUID: Device Information (0x180a)
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #215 [hci0] 221.767862
+ATT: Read By Group Type Request (0x10) len 6
+Handle range: 0x000b-0xffff
+Attribute group type: Primary Service (0x2800)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 12 #216 [hci0] 221.767939
+ATT: Read By Group Type Response (0x11) len 7
+Attribute data length: 6
+Attribute group list: 1 entry
+Handle range: 0x000b-0xffff
+UUID: Human Interface Device (0x1812)
+HCI Event: Number of Completed Packets (0x13) plen 5 #217 [hci0] 221.768187
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#210: len 12 (0 Kb/s)
+Latency: 177 msec (177-287 msec ~232 msec)
+#214: len 12 (1 Kb/s)
+Latency: 60 msec (60-287 msec ~146 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 13 #218 [hci0] 221.827679
+ATT: Find By Type Value Request (0x06) len 8
+Handle range: 0x0001-0xffff
+Attribute type: Primary Service (0x2800)
+UUID: Heart Rate (0x180d)
+mouse[10004]: < ACL Data TX: Handle.. flags 0x00 dlen 9 #219 [hci0] 221.827730
+ATT: Error Response (0x01) len 4
+Find By Type Value Request (0x06)
+Handle: 0x0001
+Error: Attribute Not Found (0x0a)
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #220 [hci0] 221.887862
+ATT: Read By Type Request (0x08) len 6
+Handle range: 0x0008-0x000a
+Attribute type: Characteristic (0x2803)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 13 #221 [hci0] 221.887941
+ATT: Read By Type Response (0x09) len 8
+Attribute data length: 7
+Attribute data list: 1 entry
+Handle: 0x0009
+Value[5]: 020a00502a
+Properties: 0x02
+Read (0x02)
+Value Handle: 0x000a
+Value UUID: PnP ID (0x2a50)
+HCI Event: Number of Completed Packets (0x13) plen 5 #222 [hci0] 221.888186
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#216: len 12 (0 Kb/s)
+Latency: 120 msec (60-287 msec ~133 msec)
+#219: len 9 (1 Kb/s)
+Latency: 60 msec (60-287 msec ~96 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 7 #223 [hci0] 221.947604
+ATT: Read Request (0x0a) len 2
+Handle: 0x000a Type: PnP ID (0x2a50)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 12 #224 [hci0] 221.947689
+ATT: Read Response (0x0b) len 7
+Value[7]: 026b1d46023705
+Handle: 0x000a Type: PnP ID (0x2a50)
+Value[7]: 026b1d46023705
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #225 [hci0] 222.007864
+ATT: Read By Type Request (0x08) len 6
+Handle range: 0x000b-0xffff
+Attribute type: Characteristic (0x2803)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 13 #226 [hci0] 222.007920
+ATT: Read By Type Response (0x09) len 8
+Attribute data length: 7
+Attribute data list: 1 entry
+Handle: 0x000c
+Value[5]: 060d004e2a
+Properties: 0x06
+Read (0x02)
+Write Without Response (0x04)
+Value Handle: 0x000d
+Value UUID: Protocol Mode (0x2a4e)
+HCI Event: Number of Completed Packets (0x13) plen 5 #227 [hci0] 222.008187
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#221: len 13 (0 Kb/s)
+Latency: 120 msec (60-287 msec ~108 msec)
+#224: len 12 (1 Kb/s)
+Latency: 60 msec (60-287 msec ~84 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #228 [hci0] 222.067642
+ATT: Read By Type Request (0x08) len 6
+Handle range: 0x000e-0xffff
+Attribute type: Characteristic (0x2803)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 13 #229 [hci0] 222.067683
+ATT: Read By Type Response (0x09) len 8
+Attribute data length: 7
+Attribute data list: 1 entry
+Handle: 0x000e
+Value[5]: 020f004a2a
+Properties: 0x02
+Read (0x02)
+Value Handle: 0x000f
+Value UUID: HID Information (0x2a4a)
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #230 [hci0] 222.127899
+ATT: Read By Type Request (0x08) len 6
+Handle range: 0x0010-0xffff
+Attribute type: Characteristic (0x2803)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 13 #231 [hci0] 222.127934
+ATT: Read By Type Response (0x09) len 8
+Attribute data length: 7
+Attribute data list: 1 entry
+Handle: 0x0010
+Value[5]: 0411004c2a
+Properties: 0x04
+Write Without Response (0x04)
+Value Handle: 0x0011
+Value UUID: HID Control Point (0x2a4c)
+HCI Event: Number of Completed Packets (0x13) plen 5 #232 [hci0] 222.128473
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#226: len 13 (0 Kb/s)
+Latency: 120 msec (60-287 msec ~102 msec)
+#229: len 13 (1 Kb/s)
+Latency: 60 msec (60-287 msec ~81 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #233 [hci0] 222.187641
+ATT: Read By Type Request (0x08) len 6
+Handle range: 0x0012-0xffff
+Attribute type: Characteristic (0x2803)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 13 #234 [hci0] 222.187679
+ATT: Read By Type Response (0x09) len 8
+Attribute data length: 7
+Attribute data list: 1 entry
+Handle: 0x0012
+Value[5]: 0213004b2a
+Properties: 0x02
+Read (0x02)
+Value Handle: 0x0013
+Value UUID: Report Map (0x2a4b)
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #235 [hci0] 222.247882
+ATT: Read By Type Request (0x08) len 6
+Handle range: 0x0014-0xffff
+Attribute type: Characteristic (0x2803)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 13 #236 [hci0] 222.247921
+ATT: Read By Type Response (0x09) len 8
+Attribute data length: 7
+Attribute data list: 1 entry
+Handle: 0x0014
+Value[5]: 9215004d2a
+Properties: 0x92
+Read (0x02)
+Notify (0x10)
+Unknown fields (0x80)
+Value Handle: 0x0015
+Value UUID: Report (0x2a4d)
+HCI Event: Number of Completed Packets (0x13) plen 5 #237 [hci0] 222.248206
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#231: len 13 (0 Kb/s)
+Latency: 120 msec (60-287 msec ~100 msec)
+#234: len 13 (1 Kb/s)
+Latency: 60 msec (60-287 msec ~80 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #238 [hci0] 222.307642
+ATT: Read By Type Request (0x08) len 6
+Handle range: 0x0016-0xffff
+Attribute type: Characteristic (0x2803)
+mouse[10004]: < ACL Data TX: Handle.. flags 0x00 dlen 9 #239 [hci0] 222.307683
+ATT: Error Response (0x01) len 4
+Read By Type Request (0x08)
+Handle: 0x0016
+Error: Attribute Not Found (0x0a)
+ACL Data RX: Handle 64 flags 0x02 dlen 7 #240 [hci0] 222.367738
+ATT: Read Request (0x0a) len 2
+Handle: 0x000f Type: HID Information (0x2a4a)
+mouse[10004]: < ACL Data TX: Handle.. flags 0x00 dlen 9 #241 [hci0] 222.367769
+ATT: Read Response (0x0b) len 4
+Value[4]: 01110002
+Handle: 0x000f Type: HID Information (0x2a4a)
+Value[4]: 01110002
+HCI Event: Number of Completed Packets (0x13) plen 5 #242 [hci0] 222.368146
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#236: len 13 (0 Kb/s)
+Latency: 120 msec (60-287 msec ~100 msec)
+#239: len 9 (1 Kb/s)
+Latency: 60 msec (60-287 msec ~80 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 7 #243 [hci0] 222.427604
+ATT: Read Request (0x0a) len 2
+Handle: 0x0013 Type: Primary Service (0x2800)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 57 #244 [hci0] 222.427635
+ATT: Read Response (0x0b) len 52
+Value[52]: 05010902a10185010901a100050919012903150025019503750181029501750581010501093009311581257f750895028106c0c0
+Handle: 0x0013 Type: Primary Service (0x2800)
+Value[52]: 05010902a10185010901a100050919012903150025019503750181029501750581010501093009311581257f750895028106c0c0
+ACL Data RX: Handle 64 flags 0x02 dlen 9 #245 [hci0] 222.487906
+ATT: Find Information Request (0x04) len 4
+Handle range: 0x0016-0xffff
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 10 #246 [hci0] 222.487953
+ATT: Find Information Response (0x05) len 5
+Format: UUID-16 (0x01)
+Handle: 0x0016
+UUID: Client Characteristic Configuration (0x2902)
+HCI Event: Number of Completed Packets (0x13) plen 5 #247 [hci0] 222.488206
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#241: len 9 (0 Kb/s)
+Latency: 120 msec (60-287 msec ~100 msec)
+#244: len 57 (7 Kb/s)
+Latency: 60 msec (60-287 msec ~80 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 9 #248 [hci0] 222.547631
+ATT: Find Information Request (0x04) len 4
+Handle range: 0x0017-0xffff
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 10 #249 [hci0] 222.547681
+ATT: Find Information Response (0x05) len 5
+Format: UUID-16 (0x01)
+Handle: 0x0017
+UUID: Characteristic Extended Properties (0x2900)
+ACL Data RX: Handle 64 flags 0x02 dlen 9 #250 [hci0] 222.607870
+ATT: Find Information Request (0x04) len 4
+Handle range: 0x0018-0xffff
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 10 #251 [hci0] 222.607914
+ATT: Find Information Response (0x05) len 5
+Format: UUID-16 (0x01)
+Handle: 0x0018
+UUID: Report Reference (0x2908)
+HCI Event: Number of Completed Packets (0x13) plen 5 #252 [hci0] 222.608189
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#246: len 10 (0 Kb/s)
+Latency: 120 msec (60-287 msec ~100 msec)
+#249: len 10 (1 Kb/s)
+Latency: 60 msec (60-287 msec ~80 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 9 #253 [hci0] 222.667631
+ATT: Find Information Request (0x04) len 4
+Handle range: 0x0019-0xffff
+mouse[10004]: < ACL Data TX: Handle.. flags 0x00 dlen 9 #254 [hci0] 222.667663
+ATT: Error Response (0x01) len 4
+Find Information Request (0x04)
+Handle: 0x0019
+Error: Attribute Not Found (0x0a)
+ACL Data RX: Handle 64 flags 0x02 dlen 7 #255 [hci0] 222.727738
+ATT: Read Request (0x0a) len 2
+Handle: 0x0018
+mouse[10004]: < ACL Data TX: Handle.. flags 0x00 dlen 7 #256 [hci0] 222.727768
+ATT: Read Response (0x0b) len 2
+Value[2]: 0101
+HCI Event: Number of Completed Packets (0x13) plen 5 #257 [hci0] 222.728145
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#251: len 10 (0 Kb/s)
+Latency: 120 msec (60-287 msec ~100 msec)
+#254: len 9 (1 Kb/s)
+Latency: 60 msec (60-287 msec ~80 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 9 #258 [hci0] 222.787631
+ATT: Write Request (0x12) len 4
+Handle: 0x0016 Type: Client Characteristic Configuration (0x2902)
+Value Handle: 0x0015 Type: Report (0x2a4d)
+Data[2]: 0100
+Notification (0x01)
+mouse[10004]: < ACL Data TX: Handle.. flags 0x00 dlen 5 #259 [hci0] 222.787657
+ATT: Write Response (0x13) len 0
+HCI Event: Number of Completed Packets (0x13) plen 5 #260 [hci0] 222.848168
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 2
+#256: len 7 (0 Kb/s)
+Latency: 120 msec (60-287 msec ~100 msec)
+#259: len 5 (0 Kb/s)
+Latency: 60 msec (60-287 msec ~80 msec)
+ACL Data RX: Handle 64 flags 0x02 dlen 11 #261 [hci0] 224.647612
+ATT: Read By Type Request (0x08) len 6
+Handle range: 0x0003-0x0007
+Attribute type: Device Name (0x2a00)
+mouse[10004]: < ACL Data TX: Handl.. flags 0x00 dlen 11 #262 [hci0] 224.647742
+ATT: Read By Type Response (0x09) len 6
+Attribute data length: 5
+Attribute data list: 1 entry
+Handle: 0x0005
+Value[3]: 484944
+HCI Event: Number of Completed Packets (0x13) plen 5 #263 [hci0] 224.862918
+Num handles: 1
+Handle: 64 Address: 66:84:65:8E:46:55 (Resolvable)
+Count: 1
+#262: len 11 (0 Kb/s)
+Latency: 215 msec (60-287 msec ~147 msec)
+ChatGPT 说：
+
+已思考 26s
+你这段 btmon log 其实挺“正常”的——至少已经把自己伪装成一个 BLE HID 设备并且成功被对方连上了，不是那种一眼死透的垃圾日志。
+下面按时间线把关键点翻出来（顺便戳你几个明显的坑）：
+
+1) 你做了什么：重置控制器 → 开始广播 HID
+Reset / Set Event Mask / LE Set Event Mask：初始化 HCI 监听和状态，没毛病。
+Write Local Name: My Pi：你把本机名字写成 My Pi，但等下你会看到读出来又是 HID（因为 GAP 里还有“短名”字段）。
+LE Set Random Address: ... (Static)：用静态随机地址做 LE 外设，很常见。
+LE Set Advertising Parameters: ADV_IND, connectable：可连接广播。
+LE Set Advertising Data 里最关键的是这几项：
+Flags：LE General Discoverable + BR/EDR Not Supported ✅（典型 LE-only）
+Appearance: Keyboard (0x03c1) ⚠️（你明明跑的是 mouse）
+Name(short): HID
+Service UUID: 0x1812（HID Service）✅
+结论：你广播出来让对方看到的是“一个键盘外观的 HID”。这就是你之后在系统里看起来像键盘、或者配对界面怪怪的根源之一。
+2) 发生了什么：对方连上来了，而且开始做 GATT 枚举
+LE Connection Complete ... Role: Peripheral ✅
+对方（central）连接成功，interval = 30ms。
+ATT: Exchange MTU 双方 MTU 244 ✅
+说明链路质量至少够用，而且不是那种 MTU 卡死的连接。
+然后对方开始遍历服务：
+发现 0x1800 GAP
+发现 0x180a Device Info
+发现 0x1812 HID ✅
+接下来读 HID 相关特征：
+Protocol Mode (0x2a4e)、HID Information (0x2a4a)、HID Control Point (0x2a4c)、Report Map (0x2a4b)、Report (0x2a4d) ✅
+3) 你到底是不是鼠标：Report Map 证明你是鼠标 ✅
+你这段 Report Map 内容：
+05 01 09 02 ... 09 30 09 31 ...
+
+Usage Page (Generic Desktop) + Usage (Mouse) + X/Y 轴，还是标准 3 按键 + X/Y 的鼠标报告描述符。
+
+所以：你“实际行为”是鼠标，但你“广告外观”写成了键盘。
+这会导致：对方 UI/系统识别、权限/配对提示、甚至缓存匹配都可能走歪。
+
+4) 最重要的一步：对方已经打开了通知（你该开始“发鼠标数据”了）
+它找到 CCCD (0x2902) 在 handle 0x0016
+然后写入：0100（Notification enable）
+ATT: Write Request
+Handle: 0x0016 ... Data[2]: 0100
+这一步之后，你这边只要往 Report characteristic（Value Handle 0x0015）发 Notification，对方就能收到鼠标移动/按键。
+如果你说“连上了但鼠标不动”——那问题通常不在配对了，而在：
+
+你根本没发 notification
+你发错 characteristic / report id
+你发的 report 长度/格式不对
+或者连接参数太慢导致你体感卡（30ms 理论上也够用但不丝滑）
+你现在该怎么做（别再瞎猜）
+A. 先验证你有没有真的在发 Report Notification
+开着 sudo btmon，然后你在程序里触发移动/点击。
+你应该能看到类似：
+
+ATT: Handle Value Notification（或 Indication）
+指向 handle 0x0015
+payload 长度符合你的 report（你这类鼠标一般 3~4 字节，按钮+X+Y，可能还带滚轮）
+如果完全没有 notification，那就是你服务端“只会被读、不会主动推数据”。
+B. 把 Advertising 里的 Appearance 改成 Mouse（别装键盘了）
+你现在广播包写的是 Keyboard (0x03C1)。鼠标应该用 Mouse (0x03C2)。
+你要改的就是 advertising data 里 Appearance 的 16-bit 值。
+改完之后，系统一般就会把它显示成鼠标（至少不会再像键盘那么离谱）。
+
+C. 你现在 interval 是 30ms：想更顺就要更快的连接参数
+30ms ≈ 33Hz 的“底层时钟”，你就算猛发也会被链路节奏限制，体感会糊。
+想接近常见“鼠标 125Hz”的感觉：
+
+interval 目标：7.5ms（BLE 最小）
+latency：0
+supervision timeout 保持合理（比如 400~1000ms）
+做法是：连接后发 Connection Parameter Update Request（走 L2CAP 或由蓝牙栈/内核接口触发）。你这套如果是自写 HCI/用户态栈，得自己补；如果走 BlueZ/GATT profile，看看有没有现成 API。
+D. 那堆 “Endpoint unregistered” 基本不用管
+那是 bluetoothd 在重置/重注册一些 endpoint（常见是音频/媒体相关）。你这里 HID 流程没被它影响。
+一句话总结
+连接、枚举、订阅通知都成功了 ✅
+你现在最大的问题反而很蠢：广播外观写成键盘（0x03C1），但 Report Map 是鼠标 ⚠️
+下一步别哭：去看你到底有没有对 0x0015 发 Handle Value Notification。没有就别幻想“为什么不动”。
+你要是把“你程序发送鼠标数据那段”贴出来（尤其是往哪个 handle/哪个 characteristic 发），我可以直接告诉你是“发错地方”还是“根本没发”。
+你说：
+anran@naoji:~/Desktop/btferret $ sudo btmon
+Bluetooth monitor ver 5.82
+btmon[15745]: = Note: Linux version 6.12.62+rpt-rpi-2712 (aarch64)                                                 0.850345
+btmon[15745]: = Note: Bluetooth subsystem version 2.22                                                             0.850347
+= New Index: 88:A2:9E:3A:34:42 (Primary,UART,hci0)                                                          [hci0] 0.850348
+= Open Index: 88:A2:9E:3A:34:42                                                                             [hci0] 0.850349
+= Index Info: 88:A2:9E:3A:34:42 (Cypress Semiconductor)                                                     [hci0] 0.850349
+bluetoothd[8526]: @ MGMT Open: bluetoothd (privileged) version 1.23                                       {0x0001} 0.850350
+mouse[15795]: @ RAW Open: mouse (privileged) version 2.22                                                 {0x0002} 6.671341
+@ MGMT Event: Class Of Device Changed (0x0007) plen 3                                              {0x0001} [hci0] 6.671353
+        Class: 0x000000
+          Major class: Miscellaneous
+          Minor class: 0x00
+@ MGMT Event: New Settings (0x0006) plen 4                                                         {0x0001} [hci0] 6.671946
+        Current settings: 0x00000ad0
+          Bondable
+          Secure Simple Pairing
+          BR/EDR
+          Low Energy
+          Secure Connections
+= Close Index: 88:A2:9E:3A:34:42                                                                            [hci0] 6.671960
+mouse[15795]: @ RAW Close: mouse                                                                          {0x0002} 6.671968
+@ MGMT Event: Index Removed (0x0005) plen 0                                                        {0x0001} [hci0] 7.172057
+bluetoothd[8526]: = Battery Provider Manager destroyed                                                             7.172448
+= Open Index: 88:A2:9E:3A:34:42                                                                             [hci0] 7.172479
+= Index Info: 88:A2:9E:3A:34:42 (Cypress Semiconductor)                                                     [hci0] 7.172482
+mouse[15795]: @ USER Open: mouse (privileged) version 2.22                                         {0x0002} [hci0] 7.172485
+mouse[15795]: < HCI Command: Reset (0x03|0x0003) plen 0                                                  #1 [hci0] 7.172549
+> HCI Event: Command Complete (0x0e) plen 4                                                              #2 [hci0] 7.176430
+      Reset (0x03|0x0003) ncmd 1
+        Status: Success (0x00)
+mouse[15795]: < HCI Command: Set Event Mask (0x03|0x0001) plen 8                                         #3 [hci0] 7.177720
+        Mask: 0x3dbff807fffbffff
+          Inquiry Complete
+          Inquiry Result
+          Connection Complete
+          Connection Request
+          Disconnection Complete
+          Authentication Complete
+          Remote Name Request Complete
+          Encryption Change
+          Change Connection Link Key Complete
+          Link Key Type Changed
+          Read Remote Supported Features Complete
+          Read Remote Version Information Complete
+          QoS Setup Complete
+          Command Complete
+          Command Status
+          Hardware Error
+          Flush Occurred
+          Role Change
+          Mode Change
+          Return Link Keys
+          PIN Code Request
+          Link Key Request
+          Link Key Notification
+          Loopback Command
+          Data Buffer Overflow
+          Max Slots Change
+          Read Clock Offset Complete
+          Connection Packet Type Changed
+          QoS Violation
+          Page Scan Mode Change
+          Page Scan Repetition Mode Change
+          Flow Specification Complete
+          Inquiry Result with RSSI
+          Read Remote Extended Features Complete
+          Synchronous Connection Complete
+          Synchronous Connection Changed
+          Sniff Subrating
+          Extended Inquiry Result
+          Encryption Key Refresh Complete
+          IO Capability Request
+          IO Capability Request Reply
+          User Confirmation Request
+          User Passkey Request
+          Remote OOB Data Request
+          Simple Pairing Complete
+          Link Supervision Timeout Changed
+          Enhanced Flush Complete
+          User Passkey Notification
+          Keypress Notification
+          Remote Host Supported Features Notification
+          LE Meta
+> HCI Event: Command Complete (0x0e) plen 4                                                              #4 [hci0] 7.178003
+      Set Event Mask (0x03|0x0001) ncmd 1
+        Status: Success (0x00)
+mouse[15795]: < HCI Command: LE Set Event Mask (0x08|0x0001) plen 8                                      #5 [hci0] 7.179127
+        Mask: 0x00000000000005ff
+          LE Connection Complete
+          LE Advertising Report
+          LE Connection Update Complete
+          LE Read Remote Used Features Complete
+          LE Long Term Key Request
+          LE Remote Connection Parameter Request
+          LE Data Length Change
+          LE Read Local P-256 Public Key Complete
+          LE Generate DHKey Complete
+          LE Direct Advertising Report
+> HCI Event: Command Complete (0x0e) plen 4                                                              #6 [hci0] 7.179430
+      LE Set Event Mask (0x08|0x0001) ncmd 1
+        Status: Success (0x00)
+mouse[15795]: < HCI Command: Write Scan Enable (0x03|0x001a) plen 1                                      #7 [hci0] 7.180544
+        Scan enable: Inquiry Scan + Page Scan (0x03)
+> HCI Event: Command Complete (0x0e) plen 4                                                              #8 [hci0] 7.180855
+      Write Scan Enable (0x03|0x001a) ncmd 1
+        Status: Success (0x00)
+mouse[15795]: < HCI Command: Write Connection Accept Timeout (0x03|0x0016) plen 2                        #9 [hci0] 7.181996
+        Timeout: 10180.000 msec (0x3fa0)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #10 [hci0] 7.182423
+      Write Connection Accept Timeout (0x03|0x0016) ncmd 1
+        Status: Success (0x00)
+mouse[15795]: < HCI Command: Write Page Timeout (0x03|0x0018) plen 2                                    #11 [hci0] 7.184708
+        Timeout: 10240.000 msec (0x4000)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #12 [hci0] 7.184987
+      Write Page Timeout (0x03|0x0018) ncmd 1
+        Status: Success (0x00)
+mouse[15795]: < HCI Command: Read Local Supported Commands (0x04|0x0002) plen 0                         #13 [hci0] 7.186097
+> HCI Event: Command Complete (0x0e) plen 68                                                            #14 [hci0] 7.186714
+      Read Local Supported Commands (0x04|0x0002) ncmd 1
+        Status: Success (0x00)
+        Commands: 204 entries
+          Inquiry (Octet 0 - Bit 0)
+          Inquiry Cancel (Octet 0 - Bit 1)
+          Periodic Inquiry Mode (Octet 0 - Bit 2)
+          Exit Periodic Inquiry Mode (Octet 0 - Bit 3)
+          Create Connection (Octet 0 - Bit 4)
+          Disconnect (Octet 0 - Bit 5)
+          Add SCO Connection (Octet 0 - Bit 6)
+          Create Connection Cancel (Octet 0 - Bit 7)
+          Accept Connection Request (Octet 1 - Bit 0)
+          Reject Connection Request (Octet 1 - Bit 1)
+          Link Key Request Reply (Octet 1 - Bit 2)
+          Link Key Request Negative Reply (Octet 1 - Bit 3)
+          PIN Code Request Reply (Octet 1 - Bit 4)
+          PIN Code Request Negative Reply (Octet 1 - Bit 5)
+          Change Connection Packet Type (Octet 1 - Bit 6)
+          Authentication Requested (Octet 1 - Bit 7)
+          Set Connection Encryption (Octet 2 - Bit 0)
+          Change Connection Link Key (Octet 2 - Bit 1)
+          Temporary Link Key (Octet 2 - Bit 2)
+          Remote Name Request (Octet 2 - Bit 3)
+          Remote Name Request Cancel (Octet 2 - Bit 4)
+          Read Remote Supported Features (Octet 2 - Bit 5)
+          Read Remote Extended Features (Octet 2 - Bit 6)
+          Read Remote Version Information (Octet 2 - Bit 7)
+          Read Clock Offset (Octet 3 - Bit 0)
+          Read LMP Handle (Octet 3 - Bit 1)
+          Sniff Mode (Octet 4 - Bit 2)
+          Exit Sniff Mode (Octet 4 - Bit 3)
+          QoS Setup (Octet 4 - Bit 6)
+          Role Discovery (Octet 4 - Bit 7)
+          Switch Role (Octet 5 - Bit 0)
+          Read Link Policy Settings (Octet 5 - Bit 1)
+          Write Link Policy Settings (Octet 5 - Bit 2)
+          Read Default Link Policy Settings (Octet 5 - Bit 3)
+          Write Default Link Policy Settings (Octet 5 - Bit 4)
+          Flow Specification (Octet 5 - Bit 5)
+          Set Event Mask (Octet 5 - Bit 6)
+          Reset (Octet 5 - Bit 7)
+          Set Event Filter (Octet 6 - Bit 0)
+          Flush (Octet 6 - Bit 1)
+          Read PIN Type (Octet 6 - Bit 2)
+          Write PIN Type (Octet 6 - Bit 3)
+          Read Stored Link Key (Octet 6 - Bit 5)
+          Write Stored Link Key (Octet 6 - Bit 6)
+          Delete Stored Link Key (Octet 6 - Bit 7)
+          Write Local Name (Octet 7 - Bit 0)
+          Read Local Name (Octet 7 - Bit 1)
+          Read Connection Accept Timeout (Octet 7 - Bit 2)
+          Write Connection Accept Timeout (Octet 7 - Bit 3)
+          Read Page Timeout (Octet 7 - Bit 4)
+          Write Page Timeout (Octet 7 - Bit 5)
+          Read Scan Enable (Octet 7 - Bit 6)
+          Write Scan Enable (Octet 7 - Bit 7)
+          Read Page Scan Activity (Octet 8 - Bit 0)
+          Write Page Scan Activity (Octet 8 - Bit 1)
+          Read Inquiry Scan Activity (Octet 8 - Bit 2)
+          Write Inquiry Scan Activity (Octet 8 - Bit 3)
+          Read Authentication Enable (Octet 8 - Bit 4)
+          Write Authentication Enable (Octet 8 - Bit 5)
+          Read Encryption Mode (Octet 8 - Bit 6)
+          Write Encryption Mode (Octet 8 - Bit 7)
+          Read Class of Device (Octet 9 - Bit 0)
+          Write Class of Device (Octet 9 - Bit 1)
+          Read Voice Setting (Octet 9 - Bit 2)
+          Write Voice Setting (Octet 9 - Bit 3)
+          Read Automatic Flush Timeout (Octet 9 - Bit 4)
+          Write Automatic Flush Timeout (Octet 9 - Bit 5)
+          Read Num Broadcast Retransmissions (Octet 9 - Bit 6)
+          Write Num Broadcast Retransmissions (Octet 9 - Bit 7)
+          Read Transmit Power Level (Octet 10 - Bit 2)
+          Read Sync Flow Control Enable (Octet 10 - Bit 3)
+          Set Controller To Host Flow Control (Octet 10 - Bit 5)
+          Host Buffer Size (Octet 10 - Bit 6)
+          Host Number of Completed Packets (Octet 10 - Bit 7)
+          Read Link Supervision Timeout (Octet 11 - Bit 0)
+          Write Link Supervision Timeout (Octet 11 - Bit 1)
+          Read Number of Supported IAC (Octet 11 - Bit 2)
+          Read Current IAC LAP (Octet 11 - Bit 3)
+          Write Current IAC LAP (Octet 11 - Bit 4)
+          Set AFH Host Channel Classification (Octet 12 - Bit 1)
+          Read Inquiry Scan Type (Octet 12 - Bit 4)
+          Write Inquiry Scan Type (Octet 12 - Bit 5)
+          Read Inquiry Mode (Octet 12 - Bit 6)
+          Write Inquiry Mode (Octet 12 - Bit 7)
+          Read Page Scan Type (Octet 13 - Bit 0)
+          Write Page Scan Type (Octet 13 - Bit 1)
+          Read AFH Channel Assessment Mode (Octet 13 - Bit 2)
+          Write AFH Channel Assessment Mode (Octet 13 - Bit 3)
+          Read Local Version Information (Octet 14 - Bit 3)
+          Read Local Supported Features (Octet 14 - Bit 5)
+          Read Local Extended Features (Octet 14 - Bit 6)
+          Read Buffer Size (Octet 14 - Bit 7)
+          Read BD ADDR (Octet 15 - Bit 1)
+          Read Failed Contact Counter (Octet 15 - Bit 2)
+          Reset Failed Contact Counter (Octet 15 - Bit 3)
+          Read Link Quality (Octet 15 - Bit 4)
+          Read RSSI (Octet 15 - Bit 5)
+          Read AFH Channel Map (Octet 15 - Bit 6)
+          Read Clock (Octet 15 - Bit 7)
+          Read Loopback Mode (Octet 16 - Bit 0)
+          Write Loopback Mode (Octet 16 - Bit 1)
+          Enable Device Under Test Mode (Octet 16 - Bit 2)
+          Setup Synchronous Connection (Octet 16 - Bit 3)
+          Accept Synchronous Connection Request (Octet 16 - Bit 4)
+          Reject Synchronous Connection Request (Octet 16 - Bit 5)
+          Read Extended Inquiry Response (Octet 17 - Bit 0)
+          Write Extended Inquiry Response (Octet 17 - Bit 1)
+          Refresh Encryption Key (Octet 17 - Bit 2)
+          Sniff Subrating (Octet 17 - Bit 4)
+          Read Simple Pairing Mode (Octet 17 - Bit 5)
+          Write Simple Pairing Mode (Octet 17 - Bit 6)
+          Read Local OOB Data (Octet 17 - Bit 7)
+          Read Inquiry Response TX Power Level (Octet 18 - Bit 0)
+          Write Inquiry Transmit Power Level (Octet 18 - Bit 1)
+          Read Default Erroneous Data Reporting (Octet 18 - Bit 2)
+          Write Default Erroneous Data Reporting (Octet 18 - Bit 3)
+          IO Capability Request Reply (Octet 18 - Bit 7)
+          User Confirmation Request Reply (Octet 19 - Bit 0)
+          User Confirmation Request Neg Reply (Octet 19 - Bit 1)
+          User Passkey Request Reply (Octet 19 - Bit 2)
+          User Passkey Request Negative Reply (Octet 19 - Bit 3)
+          Remote OOB Data Request Reply (Octet 19 - Bit 4)
+          Write Simple Pairing Debug Mode (Octet 19 - Bit 5)
+          Enhanced Flush (Octet 19 - Bit 6)
+          Remote OOB Data Request Neg Reply (Octet 19 - Bit 7)
+          Send Keypress Notification (Octet 20 - Bit 2)
+          IO Capability Request Negative Reply (Octet 20 - Bit 3)
+          Read Encryption Key Size (Octet 20 - Bit 4)
+          Set Event Mask Page 2 (Octet 22 - Bit 2)
+          Read Enhanced Transmit Power Level (Octet 24 - Bit 0)
+          Read LE Host Supported (Octet 24 - Bit 5)
+          Write LE Host Supported (Octet 24 - Bit 6)
+          LE Set Event Mask (Octet 25 - Bit 0)
+          LE Read Buffer Size (Octet 25 - Bit 1)
+          LE Read Local Supported Features (Octet 25 - Bit 2)
+          LE Set Random Address (Octet 25 - Bit 4)
+          LE Set Advertising Parameters (Octet 25 - Bit 5)
+          LE Read Advertising Channel TX Power (Octet 25 - Bit 6)
+          LE Set Advertising Data (Octet 25 - Bit 7)
+          LE Set Scan Response Data (Octet 26 - Bit 0)
+          LE Set Advertise Enable (Octet 26 - Bit 1)
+          LE Set Scan Parameters (Octet 26 - Bit 2)
+          LE Set Scan Enable (Octet 26 - Bit 3)
+          LE Create Connection (Octet 26 - Bit 4)
+          LE Create Connection Cancel (Octet 26 - Bit 5)
+          LE Read Accept List Size (Octet 26 - Bit 6)
+          LE Clear Accept List (Octet 26 - Bit 7)
+          LE Add Device To Accept List (Octet 27 - Bit 0)
+          LE Remove Device From Accept List (Octet 27 - Bit 1)
+          LE Connection Update (Octet 27 - Bit 2)
+          LE Set Host Channel Classification (Octet 27 - Bit 3)
+          LE Read Channel Map (Octet 27 - Bit 4)
+          LE Read Remote Used Features (Octet 27 - Bit 5)
+          LE Encrypt (Octet 27 - Bit 6)
+          LE Rand (Octet 27 - Bit 7)
+          LE Start Encryption (Octet 28 - Bit 0)
+          LE Long Term Key Request Reply (Octet 28 - Bit 1)
+          LE Long Term Key Request Neg Reply (Octet 28 - Bit 2)
+          LE Read Supported States (Octet 28 - Bit 3)
+          LE Receiver Test (Octet 28 - Bit 4)
+          LE Transmitter Test (Octet 28 - Bit 5)
+          LE Test End (Octet 28 - Bit 6)
+          Enhanced Setup Synchronous Connection (Octet 29 - Bit 3)
+          Enhanced Accept Synchronous Connection Request (Octet 29 - Bit 4)
+          Read Local Supported Codecs (Octet 29 - Bit 5)
+          Set MWS Channel Parameters (Octet 29 - Bit 6)
+          Set External Frame Configuration (Octet 29 - Bit 7)
+          Set MWS Signaling (Octet 30 - Bit 0)
+          Set MWS Transport Layer (Octet 30 - Bit 1)
+          Set MWS Scan Frequency Table (Octet 30 - Bit 2)
+          Get MWS Transport Layer Configuration (Octet 30 - Bit 3)
+          Set MWS Pattern Configuration (Octet 30 - Bit 4)
+          Set Triggered Clock Capture (Octet 30 - Bit 5)
+          Truncated Page (Octet 30 - Bit 6)
+          Truncated Page Cancel (Octet 30 - Bit 7)
+          Set Connectionless Peripheral Broadcast (Octet 31 - Bit 0)
+          Set Connectionless Peripheral Broadcast Receive (Octet 31 - Bit 1)
+          Start Synchronization Train (Octet 31 - Bit 2)
+          Receive Synchronization Train (Octet 31 - Bit 3)
+          Set Reserved LT_ADDR (Octet 31 - Bit 4)
+          Delete Reserved LT_ADDR (Octet 31 - Bit 5)
+          Set Connectionless Peripheral Broadcast Data (Octet 31 - Bit 6)
+          Read Synchronization Train Parameters (Octet 31 - Bit 7)
+          Write Synchronization Train Parameters (Octet 32 - Bit 0)
+          Remote OOB Extended Data Request Reply (Octet 32 - Bit 1)
+          Read Secure Connections Host Support (Octet 32 - Bit 2)
+          Write Secure Connections Host Support (Octet 32 - Bit 3)
+          Read Authenticated Payload Timeout (Octet 32 - Bit 4)
+          Write Authenticated Payload Timeout (Octet 32 - Bit 5)
+          Read Local OOB Extended Data (Octet 32 - Bit 6)
+          Write Secure Connections Test Mode (Octet 32 - Bit 7)
+          Read Extended Page Timeout (Octet 33 - Bit 0)
+          Write Extended Page Timeout (Octet 33 - Bit 1)
+          Read Extended Inquiry Length (Octet 33 - Bit 2)
+          Write Extended Inquiry Length (Octet 33 - Bit 3)
+          LE Remote Connection Parameter Request Reply (Octet 33 - Bit 4)
+          LE Remote Connection Parameter Request Negative Reply (Octet 33 - Bit 5)
+          LE Set Data Length (Octet 33 - Bit 6)
+          LE Read Suggested Default Data Length (Octet 33 - Bit 7)
+          LE Write Suggested Default Data Length (Octet 34 - Bit 0)
+          LE Read Local P-256 Public Key (Octet 34 - Bit 1)
+          LE Generate DHKey (Octet 34 - Bit 2)
+          LE Read Maximum Data Length (Octet 35 - Bit 3)
+          Read Local Simple Pairing Options (Octet 41 - Bit 3)
+mouse[15795]: < HCI Command: LE Rand (0x08|0x0018) plen 0                                               #15 [hci0] 7.191406
+> HCI Event: Command Complete (0x0e) plen 12                                                            #16 [hci0] 7.191761
+      LE Rand (0x08|0x0018) ncmd 1
+        Status: Success (0x00)
+        Random number: 0x9354a75b7f0a7583
+mouse[15795]: < HCI Command: Read BD ADDR (0x04|0x0009) plen 0                                          #17 [hci0] 7.193089
+> HCI Event: Command Complete (0x0e) plen 10                                                            #18 [hci0] 7.193687
+      Read BD ADDR (0x04|0x0009) ncmd 1
+        Status: Success (0x00)
+        Address: 88:A2:9E:3A:34:42 (Raspberry Pi (Trading) Ltd)
+mouse[15795]: < HCI Command: LE Read Buffer Size (0x08|0x0002) plen 0                                   #19 [hci0] 7.199242
+> HCI Event: Command Complete (0x0e) plen 7                                                             #20 [hci0] 7.199565
+      LE Read Buffer Size (0x08|0x0002) ncmd 1
+        Status: Success (0x00)
+        Data packet length: 251
+        Num data packets: 7
+mouse[15795]: < HCI Command: Write Local Name (0x03|0x0013) plen 248                                    #21 [hci0] 7.201009
+        Name: My Pi
+mouse[15795]: < HCI Command: LE Set Random Address (0x08|0x0005) plen 6                                 #22 [hci0] 7.201017
+        Address: F2:F5:8F:09:6D:B8 (Static)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #23 [hci0] 7.202211
+      Write Local Name (0x03|0x0013) ncmd 1
+        Status: Success (0x00)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #24 [hci0] 7.202370
+      LE Set Random Address (0x08|0x0005) ncmd 1
+        Status: Success (0x00)
+mouse[15795]: < HCI Command: LE Set Advertising Parameters (0x08|0x0006) plen 15                        #25 [hci0] 7.204513
+        Min advertising interval: 320.000 msec (0x0200)
+        Max advertising interval: 320.000 msec (0x0200)
+        Type: Connectable undirected - ADV_IND (0x00)
+        Own address type: Random (0x01)
+        Direct address type: Public (0x00)
+        Direct address: 00:00:00:00:00:00 (OUI 00-00-00)
+        Channel map: 37, 38, 39 (0x07)
+        Filter policy: Allow Scan Request from Any, Allow Connect Request from Any (0x00)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #26 [hci0] 7.204792
+      LE Set Advertising Parameters (0x08|0x0006) ncmd 1
+        Status: Success (0x00)
+mouse[15795]: < HCI Command: LE Set Advertising Data (0x08|0x0008) plen 32                              #27 [hci0] 7.206572
+        Length: 16
+        Flags: 0x06
+          LE General Discoverable Mode
+          BR/EDR Not Supported
+        Appearance: Keyboard (0x03c1)
+        Name (short): HID
+        16-bit Service UUIDs (partial): 1 entry
+          Human Interface Device (0x1812)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #28 [hci0] 7.206967
+      LE Set Advertising Data (0x08|0x0008) ncmd 1
+        Status: Success (0x00)
+mouse[15795]: < HCI Command: LE Read Local P-256 Public Key (0x08|0x0025) plen 0                        #29 [hci0] 7.208072
+> HCI Event: Command Status (0x0f) plen 4                                                               #30 [hci0] 7.208350
+      LE Read Local P-256 Public Key (0x08|0x0025) ncmd 1
+        Status: Success (0x00)
+> HCI Event: LE Meta Event (0x3e) plen 66                                                               #31 [hci0] 7.253755
+      LE Read Local P-256 Public Key Complete (0x08)
+        Status: Success (0x00)
+        Local P-256 public key:
+          X[32]: afbad45f49dbb130f4061f72f2c6350fd2c19e2821d7b0403997747a7145b377
+          Y[32]: b2532222c91ab7f277ce6f01c65f34dd3d4a3c1708b4d067c81f02d821e933bb
+mouse[15795]: < HCI Command: LE Set Random Address (0x08|0x0005) plen 6                                 #32 [hci0] 7.254898
+        Address: D3:56:D6:74:31:05 (Static)
+mouse[15795]: < HCI Command: LE Set Advertising Parameters (0x08|0x0006) plen 15                        #33 [hci0] 7.254917
+        Min advertising interval: 320.000 msec (0x0200)
+        Max advertising interval: 320.000 msec (0x0200)
+        Type: Connectable undirected - ADV_IND (0x00)
+        Own address type: Random (0x01)
+        Direct address type: Public (0x00)
+        Direct address: 00:00:00:00:00:00 (OUI 00-00-00)
+        Channel map: 37, 38, 39 (0x07)
+        Filter policy: Allow Scan Request from Any, Allow Connect Request from Any (0x00)
+mouse[15795]: < HCI Command: LE Set Advertising Data (0x08|0x0008) plen 32                              #34 [hci0] 7.254956
+        Length: 16
+        Flags: 0x06
+          LE General Discoverable Mode
+          BR/EDR Not Supported
+        Appearance: Keyboard (0x03c1)
+        Name (short): HID
+        16-bit Service UUIDs (partial): 1 entry
+          Human Interface Device (0x1812)
+mouse[15795]: < HCI Command: LE Set Advertise Enable (0x08|0x000a) plen 1                               #35 [hci0] 7.254965
+        Advertising: Enabled (0x01)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #36 [hci0] 7.255377
+      LE Set Random Address (0x08|0x0005) ncmd 1
+        Status: Success (0x00)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #37 [hci0] 7.255526
+      LE Set Advertising Parameters (0x08|0x0006) ncmd 1
+        Status: Success (0x00)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #38 [hci0] 7.255706
+      LE Set Advertising Data (0x08|0x0008) ncmd 1
+        Status: Success (0x00)
+> HCI Event: Command Complete (0x0e) plen 4                                                             #39 [hci0] 7.255932
+      LE Set Advertise Enable (0x08|0x000a) ncmd 1
+        Status: Success (0x00)
+> HCI Event: LE Meta Event (0x3e) plen 19                                                              #40 [hci0] 10.163470
+      LE Connection Complete (0x01)
+        Status: Success (0x00)
+        Handle: 64
+        Role: Peripheral (0x01)
+        Peer address type: Random (0x01)
+        Peer address: 52:F3:A4:79:49:03 (Resolvable)
+        Connection interval: 30.00 msec (0x0018)
+        Connection latency: 0 (0x0000)
+        Supervision timeout: 720 msec (0x0048)
+        Central clock accuracy: 0x01
+mouse[15795]: < ACL Data TX: Handle 64 flags 0x00 dlen 7                                               #41 [hci0] 10.163539
+      ATT: Exchange MTU Request (0x02) len 2
+        Client RX MTU: 244
+> HCI Event: Vendor (0xff) plen 5                                                                      #42 [hci0] 10.163558
+        55 00 00 40 00                                   U..@.           
+btmon[15745]: @ RAW Open: btmon (privileged) version 2.22                                                {0x0003} 10.163647
+btmon[15745]: @ RAW Close: btmon                                                                         {0x0003} 10.163650
+> HCI Event: LE Meta Event (0x3e) plen 11                                                              #43 [hci0] 10.344088
+      LE Data Length Change (0x07)
+        Handle: 64 Address: 52:F3:A4:79:49:03 (Resolvable)
+        Max TX octets: 27
+        Max TX time: 328
+        Max RX octets: 251
+        Max RX time: 2120
+mouse[15795]: < HCI Command: LE Set Data Length (0x08|0x0022) plen 6                                   #44 [hci0] 10.344176
+        Handle: 64 Address: 52:F3:A4:79:49:03 (Resolvable)
+        TX octets: 251
+        TX time: 2048
+> HCI Event: Command Complete (0x0e) plen 6                                                            #45 [hci0] 10.344545
+      LE Set Data Length (0x08|0x0022) ncmd 1
+        Status: Success (0x00)
+        Handle: 64 Address: 52:F3:A4:79:49:03 (Resolvable)
+> ACL Data RX: Handle 64 flags 0x02 dlen 7                                                             #46 [hci0] 10.373644
+      ATT: Exchange MTU Request (0x02) len 2
+        Client RX MTU: 527
+mouse[15795]: < ACL Data TX: Handle 64 flags 0x00 dlen 7                                               #47 [hci0] 10.375745
+      ATT: Exchange MTU Response (0x03) len 2
+        Server RX MTU: 247
+> HCI Event: LE Meta Event (0x3e) plen 11                                                              #48 [hci0] 10.464087
+      LE Data Length Change (0x07)
+        Handle: 64 Address: 52:F3:A4:79:49:03 (Resolvable)
+        Max TX octets: 242
+        Max TX time: 2048
+        Max RX octets: 251
+        Max RX time: 2120
+> ACL Data RX: Handle 64 flags 0x02 dlen 7                                                             #49 [hci0] 10.523741
+      ATT: Exchange MTU Response (0x03) len 2
+        Server RX MTU: 244
+> ACL Data RX: Handle 64 flags 0x02 dlen 13                                                            #50 [hci0] 10.524198
+      ATT: Find By Type Value Request (0x06) len 8
+        Handle range: 0x0001-0xffff
+        Attribute type: Primary Service (0x2800)
+          UUID: Heart Rate (0x180d)
+> HCI Event: Number of Completed Packets (0x13) plen 5                                                 #51 [hci0] 10.524226
+        Num handles: 1
+        Handle: 64 Address: 52:F3:A4:79:49:03 (Resolvable)
+        Count: 2
+        #41: len 7 (0 Kb/s)
+        Latency: 360 msec (360-360 msec ~360 msec)
+        #47: len 7 (0 Kb/s)
+        Latency: 148 msec (148-360 msec ~254 msec)
+mouse[15795]: < ACL Data TX: Handle 64 flags 0x00 dlen 9                                               #52 [hci0] 10.524248
+      ATT: Error Response (0x01) len 4
+        Find By Type Value Request (0x06)
+        Handle: 0x0001
+        Error: Attribute Not Found (0x0a)
+> ACL Data RX: Handle 64 flags 0x02 dlen 7                                                             #53 [hci0] 10.583661
+      ATT: Read Request (0x0a) len 2
+        Handle: 0x000a Type: Characteristic (0x2803)
+mouse[15795]: < ACL Data TX: Handle 64 flags 0x00 dlen 12                                              #54 [hci0] 10.583717
+      ATT: Read Response (0x0b) len 7
+        Value[7]: 026b1d46023705
+        Handle: 0x000a Type: Characteristic (0x2803)
+        Value[7]: 026b1d46023705
+            Properties: 0x02
+              Read (0x02)
+            Value Handle: 0x1d6b
+            Value UUID: Unknown (0x05370246)
+> ACL Data RX: Handle 64 flags 0x02 dlen 7                                                             #55 [hci0] 10.643794
+      ATT: Read Request (0x0a) len 2
+        Handle: 0x000f
+mouse[15795]: < ACL Data TX: Handle 64 flags 0x00 dlen 9                                               #56 [hci0] 10.643853
+      ATT: Read Response (0x0b) len 4
+        Value[4]: 01110002
+> HCI Event: Number of Completed Packets (0x13) plen 5                                                 #57 [hci0] 10.644213
+        Num handles: 1
+        Handle: 64 Address: 52:F3:A4:79:49:03 (Resolvable)
+        Count: 2
+        #52: len 9 (0 Kb/s)
+        Latency: 119 msec (119-360 msec ~187 msec)
+        #54: len 12 (1 Kb/s)
+        Latency: 60 msec (60-360 msec ~123 msec)
+> ACL Data RX: Handle 64 flags 0x02 dlen 7                                                             #58 [hci0] 10.703662
+      ATT: Read Request (0x0a) len 2
+        Handle: 0x0013 Type: Primary Service (0x2800)
+mouse[15795]: < ACL Data TX: Handle 64 flags 0x00 dlen 57                                              #59 [hci0] 10.703713
+      ATT: Read Response (0x0b) len 52
+        Value[52]: 05010902a10185010901a100050919012903150025019503750181029501750581010501093009311581257f750895028106c0c0
+        Handle: 0x0013 Type: Primary Service (0x2800)
+        Value[52]: 05010902a10185010901a100050919012903150025019503750181029501750581010501093009311581257f750895028106c0c0
+> ACL Data RX: Handle 64 flags 0x02 dlen 7                                                             #60 [hci0] 10.763795
+      ATT: Read Request (0x0a) len 2
+        Handle: 0x0018
+mouse[15795]: < ACL Data TX: Handle 64 flags 0x00 dlen 7                                               #61 [hci0] 10.763851
+      ATT: Read Response (0x0b) len 2
+        Value[2]: 0101
+> HCI Event: Number of Completed Packets (0x13) plen 5                                                 #62 [hci0] 10.764207
+        Num handles: 1
+        Handle: 64 Address: 52:F3:A4:79:49:03 (Resolvable)
+        Count: 2
+        #56: len 9 (0 Kb/s)
+        Latency: 120 msec (60-360 msec ~122 msec)
+        #59: len 57 (7 Kb/s)
+        Latency: 60 msec (60-360 msec ~91 msec)
+> ACL Data RX: Handle 64 flags 0x02 dlen 9                                                             #63 [hci0] 10.823688
+      ATT: Write Request (0x12) len 4
+        Handle: 0x0016 Type: Client Characteristic Configuration (0x2902)
+        Value Handle: 0x0015 Type: Vendor specific (f36b109d-66f2-a9a1-1241-6838dbe57277)
+          Data[2]: 0100
+            Notification (0x01)
+mouse[15795]: < ACL Data TX: Handle 64 flags 0x00 dlen 5                                               #64 [hci0] 10.823745
+      ATT: Write Response (0x13) len 0
+> HCI Event: Number of Completed Packets (0x13) plen 5                                                 #65 [hci0] 10.883970
+        Num handles: 1
+        Handle: 64 Address: 52:F3:A4:79:49:03 (Resolvable)
+        Count: 2
+        #61: len 7 (0 Kb/s)
+        Latency: 120 msec (60-360 msec ~105 msec)
+        #64: len 5 (0 Kb/s)
+        Latency: 60 msec (60-360 msec ~82 msec)
+> ACL Data RX: Handle 64 flags 0x02 dlen 11                                                            #66 [hci0] 12.383722
+      ATT: Read By Type Request (0x08) len 6
+        Handle range: 0x0003-0x0007
+        Attribute type: Device Name (0x2a00)
+mouse[15795]: < ACL Data TX: Handle 64 flags 0x00 dlen 11                                              #67 [hci0] 12.383809
+      ATT: Read By Type Response (0x09) len 6
+        Attribute data length: 5
+        Attribute data list: 1 entry
+        Handle: 0x0005
+        Value[3]: 484944
+> HCI Event: Number of Completed Packets (0x13) plen 5                                                 #68 [hci0] 12.675145
+        Num handles: 1
+        Handle: 64 Address: 52:F3:A4:79:49:03 (Resolvable)
+        Count: 1
+        #67: len 11 (0 Kb/s)
+        Latency: 291 msec (60-360 msec ~187 msec)

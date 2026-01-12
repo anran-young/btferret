@@ -48,9 +48,9 @@ DEVICE = My Pi   TYPE=Mesh  node=1  ADDRESS = DC:A6:32:04:DB:56
   PRIMARY_SERVICE = 1812
     LECHAR=Protocol Mode   SIZE=1  Permit=06  UUID=2A4E  
     LECHAR=HID Info        SIZE=4  Permit=02  UUID=2A4A  
-    LECHAR=HID Ctl Point   SIZE=8  Permit=04  UUID=2A4C  
+    LECHAR=HID Ctl Point   SIZE=1  Permit=04  UUID=2A4C  
     LECHAR=Report Map      SIZE=52 Permit=02  UUID=2A4B  
-    LECHAR=Report1         SIZE=3  Permit=92  UUID=2A4D  
+    LECHAR=Report1         SIZE=3  Permit=12  UUID=2A4D  
         ; Report1 must have Report ID = 1 
         ;   0x85, 0x01 in Report Map
         ; unsigned char uuid[2]={0x2A,0x4D};
@@ -140,7 +140,7 @@ int main()
   randadd[1] = 0x56;
   randadd[2] = 0xD6;
   randadd[3] = 0x74;
-  randadd[4] = 0x33;
+  randadd[4] = 0x31;
   randadd[5] = 0x05;
   set_le_random_address(randadd);
      

@@ -268,7 +268,9 @@ int py_cmn_callback(PyObject *pycallback,int clientnode,unsigned char *dat,int d
   {
   int n,err;
   PyObject *args,*xobj,*ret,*cnode,*dlen;
+  PyGILState_STATE gstate;
   
+  gstate = PyGILState_Ensure();
   if(PyErr_Occurred() != NULL)
     {
     PyErr_Print(); 
@@ -311,6 +313,7 @@ int py_cmn_callback(PyObject *pycallback,int clientnode,unsigned char *dat,int d
     {
     printf("Callback system error - Server stopped\n");
     PyErr_Clear();
+    PyGILState_Release(gstate);
     return(SERVER_EXIT);
     }     
     
@@ -322,10 +325,12 @@ int py_cmn_callback(PyObject *pycallback,int clientnode,unsigned char *dat,int d
     PyErr_Clear();
     if(ret != NULL)
       Py_DECREF(ret);
+    PyGILState_Release(gstate);
     return(SERVER_EXIT);
     }
   n = PyLong_AsLong(ret);
   Py_DECREF(ret);
+  PyGILState_Release(gstate);
   return(n);
   }
 
@@ -334,7 +339,9 @@ int py_us_callback(PyObject *pycallback,int clientnode,int op,int cticn,unsigned
   {
   int n,err;
   PyObject *args,*xobj,*ret,*cnode,*dlen,*opr,*ctn;
+  PyGILState_STATE gstate;
   
+  gstate = PyGILState_Ensure();
   if(PyErr_Occurred() != NULL)
     {
     PyErr_Print(); 
@@ -391,6 +398,7 @@ int py_us_callback(PyObject *pycallback,int clientnode,int op,int cticn,unsigned
     {
     printf("Callback system error - Server stopped\n");
     PyErr_Clear();
+    PyGILState_Release(gstate);
     return(SERVER_EXIT);
     }     
     
@@ -402,10 +410,12 @@ int py_us_callback(PyObject *pycallback,int clientnode,int op,int cticn,unsigned
     PyErr_Clear();
     if(ret != NULL)
       Py_DECREF(ret);
+    PyGILState_Release(gstate);
     return(SERVER_EXIT);
     }
   n = PyLong_AsLong(ret);
   Py_DECREF(ret);
+  PyGILState_Release(gstate);
   return(n);
   }
 
@@ -414,7 +424,9 @@ int py_mesh_callback(PyObject *pycallback,int clientnode,unsigned char *dat,int 
   {
   int n,err;
   PyObject *args,*xobj,*ret,*cnode,*dlen;
+  PyGILState_STATE gstate;
 
+  gstate = PyGILState_Ensure();
   if(PyErr_Occurred() != NULL)
     {
     PyErr_Print(); 
@@ -457,6 +469,7 @@ int py_mesh_callback(PyObject *pycallback,int clientnode,unsigned char *dat,int 
     {
     printf("Callback system error - Server stopped\n");
     PyErr_Clear();
+    PyGILState_Release(gstate);
     return(SERVER_EXIT);
     }     
 
@@ -468,10 +481,12 @@ int py_mesh_callback(PyObject *pycallback,int clientnode,unsigned char *dat,int 
     PyErr_Clear();
     if(ret != NULL)
       Py_DECREF(ret);
+    PyGILState_Release(gstate);
     return(SERVER_EXIT);
     }
   n = PyLong_AsLong(ret);
   Py_DECREF(ret);
+  PyGILState_Release(gstate);
   return(n);
   }
 
@@ -480,8 +495,9 @@ int py_le_callback(PyObject *pycallback,int clientnode,int op,int cticn)
   {
   int n,err;
   PyObject *args,*ret,*cnode,*opr,*ctn; 
+  PyGILState_STATE gstate;
   
-
+  gstate = PyGILState_Ensure();
   if(PyErr_Occurred() != NULL)
     {
     PyErr_Print(); 
@@ -524,6 +540,7 @@ int py_le_callback(PyObject *pycallback,int clientnode,int op,int cticn)
     {
     printf("Callback system error - Server stopped\n");
     PyErr_Clear();
+    PyGILState_Release(gstate);
     return(SERVER_EXIT);
     }
                
@@ -535,11 +552,13 @@ int py_le_callback(PyObject *pycallback,int clientnode,int op,int cticn)
     PyErr_Clear();
     if(ret != NULL)
       Py_DECREF(ret);
+    PyGILState_Release(gstate);
     return(SERVER_EXIT);
     }
     
   n = PyLong_AsLong(ret);
   Py_DECREF(ret);
+  PyGILState_Release(gstate);
   return(n);
   }
 
@@ -547,7 +566,9 @@ void py_notify_callback(PyObject *pycallback,int clientnode,int cticn,unsigned c
   {
   int err;
   PyObject *args,*xobj,*ret,*cnode,*ctn,*dlen;
+  PyGILState_STATE gstate;
  
+  gstate = PyGILState_Ensure();
   if(PyErr_Occurred() != NULL)
     {
     PyErr_Print(); 
@@ -597,6 +618,7 @@ void py_notify_callback(PyObject *pycallback,int clientnode,int cticn,unsigned c
     {
     printf("Callback system error - Server stopped\n");
     PyErr_Clear();
+    PyGILState_Release(gstate);
     return;
     }     
 
@@ -610,6 +632,7 @@ void py_notify_callback(PyObject *pycallback,int clientnode,int cticn,unsigned c
     printf("Error in Notify callback code\n");
     }
   Py_DECREF(ret);
+  PyGILState_Release(gstate);
   } 
 
 // void classic_scan(void);
@@ -1006,7 +1029,11 @@ static PyObject* Le_server(PyObject* self,PyObject* args)
     if(!PyFunction_Check(py_lecallback))
       printerror((PyObject*)Le_server); 
     else
+      {
+      Py_BEGIN_ALLOW_THREADS
       n = le_server(NULL,timerds);
+      Py_END_ALLOW_THREADS
+      }
     }      
   return Py_BuildValue("i",n); 
   }
@@ -1919,4 +1946,3 @@ void hexprint(unsigned char *buf, int len)
     }
   while(i < len); 
   }
-

@@ -2,36 +2,33 @@
 import btfpy
 import os
 
-# ********** Bluetooth mouse **********
-# From https://github.com/petzval/btferret
-#   Version 20 or later
-#   Build btfpy.so module - instructions in README file
+# ********** 蓝牙鼠标（BLE HID） **********
+# 源码来自：https://github.com/petzval/btferret
+#   需要 20 或更高版本
+#   需要构建 btfpy.so 模块（见 README 的说明）
 #
-# Download
+# 下载文件：
 #   mouse.py
 #   mouse.txt
-# 
-# Edit mouse.txt to set ADDRESS=
-# to the address of the local device
-# that runs this code
 #
-# Run
+# 编辑 mouse.txt，把 ADDRESS= 设为运行本代码的本机蓝牙地址
+#
+# 运行：
 #   sudo python3 mouse.py
 #
-# Connect from phone/tablet/PC to "HID" device
+# 在手机/平板/PC 上连接名为 "HID" 的设备
 #
-# Mouse data from /dev/input/mouse0 sent to client
+# 本程序把 /dev/input/mouse0 的鼠标数据发送给客户端
 #
-# This code sets an unchanging random address.
-# If connection is unreliable try changing the address.
+# 本代码会设置一个“固定不变”的随机地址。
+# 如果连接不稳定，可以尝试更换该随机地址。
 #
-# See HID Devices section in documentation for 
-# more infomation.
+# 更多信息请看文档里的 HID Devices 章节。
 #
-# ********************************    
+# ********************************
 
 
-#*********  mouse.txt DEVICES file ******
+#********* mouse.txt 的 DEVICES 配置示例 ******
 #DEVICE = My Pi   TYPE=Mesh  node=1  ADDRESS = DC:A6:32:04:DB:56
 #  PRIMARY_SERVICE = 1800
 #    LECHAR=Device Name   SIZE=4   Permit=02 UUID=2A00  
@@ -44,77 +41,77 @@ import os
 #    LECHAR=HID Ctl Point   SIZE=8  Permit=04  UUID=2A4C  
 #    LECHAR=Report Map      SIZE=52 Permit=02  UUID=2A4B  
 #    LECHAR=Report1         SIZE=3  Permit=92  UUID=2A4D  
-#        ; Report1 must have Report ID = 1 
-#        ;   0x85, 0x01 in Report Map
+#        ; Report1 必须包含 Report ID = 1
+#        ;   在 Report Map 中对应 0x85, 0x01
 #        ; unsigned char uuid[2]={0x2A,0x4D};
 #        ; index = find_ctic_index(localnode(),UUID_2,uuid);
-#        ; Send data: write_ctic(localnode(),index,data,0);
+#        ; 发送数据：write_ctic(localnode(),index,data,0);
 #********/
 
 
-#**** MOUSE REPORT MAP *****
-# From Appendix E.10 in the following:
+#**** 鼠标 REPORT MAP（HID 描述符） *****
+# 来自下列文档的附录 E.10：
 # https://www.usb.org/sites/default/files/documents/hid1_11.pdf
-# Report ID = 1 has been added (0x85,0x01)
-# NOTE the size of reportmap (52 in this case) must appear in mouse.txt as follows:
-#    LECHAR=Report Map      SIZE=52 Permit=02  UUID=2A4B  
+# 这里额外加入了 Report ID = 1（0x85, 0x01）
+# 注意：reportmap 的长度（此处为 52）必须在 mouse.txt 里对应配置，例如：
+#    LECHAR=Report Map      SIZE=52 Permit=02  UUID=2A4B
 reportmap = [0x05,0x01,0x09,0x02,0xA1,0x01,0x85,0x01,0x09,0x01,0xA1,0x00,0x05,0x09,0x19,0x01,\
              0x29,0x03,0x15,0x00,0x25,0x01,0x95,0x03,0x75,0x01,0x81,0x02,0x95,0x01,0x75,0x05,\
              0x81,0x01,0x05,0x01,0x09,0x30,0x09,0x31,0x15,0x81,0x25,0x7F,0x75,0x08,0x95,0x02,\
              0x81,0x06,0xC0,0xC0]
 
-   # NOTE the size of report (3 in this case) must appear in keyboard.txt as follows:
-   #   LECHAR=Report1         SIZE=3  Permit=92  UUID=2A4D  
+  # 注意：report 的长度（此处为 3）也必须在 mouse.txt 里对应配置，例如：
+  #   LECHAR=Report1         SIZE=3  Permit=92  UUID=2A4D
 report = [0,0,0]
 
-name = "HID"
-appear = [0xC2,0x03]  # 03C2 = mouse icon appears on connecting device 
+name = "幻肢"
+appear = [0xC2,0x03]  # 03C2 = 在连接设备上显示“鼠标”图标
 pnpinfo = [0x02,0x6B,0x1D,0x46,0x02,0x37,0x05]
 protocolmode = [0x01]
 hidinfo = [0x01,0x11,0x00,0x02]
 reportindex = -1
 node = 0
-xydel = 8   # cursor step size
+xydel = 8   # 光标步进大小（本文件中未使用）
 fd = None
 
 def lecallback(clientnode,op,cticn):
   global xydel
   global fd
        
-  if(op == btfpy.LE_CONNECT):
+  if(op == btfpy.LE_CONNECT):  # 客户端已连接
     fd = open('/dev/input/mouse0','rb')
     if(fd == None):
       print("Connected OK. Failed to open /dev/input/mouse0. x stops server")
     else: 
       print("Connected OK. Mouse sent to client. x stops server")
-      os.set_blocking(fd.fileno(),False)
+      os.set_blocking(fd.fileno(),False)  # 设置为“非阻塞读取”（没有数据时不阻塞）
     
-  if(fd != None and op == btfpy.LE_TIMER):   
-    buf = fd.read(3)
-    if(buf != None and len(buf) == 3):
-      send_mouse(buf[1],-buf[2],buf[0])      
-      # OR if Y is reversed  send_mouse(buf[1],buf[2],buf[0])
-  if(op == btfpy.LE_DISCONNECT):
-    return(btfpy.SERVER_EXIT)
+  if(fd != None and op == btfpy.LE_TIMER):   # 定时器事件到（由 Le_server 的周期触发）
+    buf = fd.read(3)  # 尝试读取 3 字节鼠标数据
+    if(buf != None and len(buf) == 3):  # 读到完整数据
+      send_mouse(buf[1],-buf[2],buf[0])  # 发送鼠标数据（此处对 Y 取反）
+      # 如果发现 Y 方向相反，可改为：send_mouse(buf[1],buf[2],buf[0])
+  if(op == btfpy.LE_DISCONNECT):  # 断开连接
+    return(btfpy.SERVER_EXIT)  # 退出服务器
   return(btfpy.SERVER_CONTINUE)
 
-#*********** SEND MOUSE *****************
-# x,y = mouse movement -127 to 127
+#*********** 发送鼠标报告（HID Report） *****************
+# x, y：鼠标相对位移，范围 -127 到 127
 #
-# but  1 = Left button click
-#      2 = Right button click
-#      4 = Middle button click
-#  
-#  For a single click these button presses are followed
-#  by a buf[0]=0 send which indicates button up.
-#      
+# but：按键位（bit）
+#   1 = 左键
+#   2 = 右键
+#   4 = 中键
+#
+# 对于“单击”，通常会先发送按下（例如 but=1），再发送一次 but=0 表示抬起。
+#
 #********************************/
 
 def send_mouse(x,y,but):
   global reportindex
   global node
 
-  # convert signed xy to signed byte
+  # 把有符号的 x/y（-127..127）转换为 0..255 的单字节表示
   if(x < 0):
     ux = x + 256
   else:
@@ -125,13 +122,13 @@ def send_mouse(x,y,but):
   else:
     uy = y
            
-  # send to Report1
+  # 写入 Report1（通知/上报给客户端）
   btfpy.Write_ctic(node,reportindex,[but,ux,uy],0)
 
   return
 
 
-############ START ###########
+############ 启动入口 ###########
    
 if(btfpy.Init_blue("mouse.txt") == 0):
   exit(0)
@@ -142,14 +139,14 @@ if(btfpy.Localnode() != 1):
       
 node = btfpy.Localnode()    
 
-# look up Report1 index
+# 查找 Report1 的 characteristic 索引
 uuid = [0x2A,0x4D]
 reportindex = btfpy.Find_ctic_index(node,btfpy.UUID_2,uuid)
 if(reportindex < 0):
   print("Failed to find Report characteristic")
   exit(0)
 
-  # Write data to local characteristics  node=local node
+  # 把数据写到本地特征值（node=本机）
 uuid = [0x2A,0x00]
 btfpy.Write_ctic(node,btfpy.Find_ctic_index(node,btfpy.UUID_2,uuid),name,0) 
 
@@ -171,27 +168,25 @@ btfpy.Write_ctic(node,btfpy.Find_ctic_index(node,btfpy.UUID_2,uuid),report,0)
 uuid = [0x2A,0x50]
 btfpy.Write_ctic(node,btfpy.Find_ctic_index(node,btfpy.UUID_2,uuid),pnpinfo,0)
                             
-  # Set unchanging random address by hard-coding a fixed value.
-  # If connection produces an "Attempting Classic connection"
-  # error then choose a different address.
-  # If set_le_random_address() is not called, the system will set a
-  # new and different random address every time this code is run.  
- 
-  # Choose the following 6 numbers
-  # 2 hi bits of first number must be 1
+  # 通过硬编码固定值来设置一个“恒定不变”的随机地址。
+  # 如果连接时出现 "Attempting Classic connection" 之类错误，换一个地址试试。
+  # 如果不调用 set_le_random_address()，系统会在每次运行时生成不同的随机地址。
+
+  # 选择下面 6 个字节：
+  # 第一个字节的高 2 位必须为 1
 randadd = [0xD3,0x56,0xD6,0x74,0x33,0x05]
 btfpy.Set_le_random_address(randadd)
      
   
-btfpy.Set_le_wait(20000)  # Allow 20 seconds for connection to complete
+btfpy.Set_le_wait(20000)  # 允许最多 20 秒完成连接
                                          
-btfpy.Le_pair(btfpy.Localnode(),btfpy.JUST_WORKS,0)  # Easiest option, but if client requires
-                                                     # passkey security - remove this command  
+btfpy.Le_pair(btfpy.Localnode(),btfpy.JUST_WORKS,0)  # 最简单的配对方式；如果客户端要求
+                                                     # 密码（passkey）安全，则移除此命令
 
 btfpy.Set_flags(btfpy.FAST_TIMER,btfpy.FLAG_ON)
-btfpy.Le_server(lecallback,20)  # 20ms fast timer
+btfpy.Le_server(lecallback,20)  # 20ms 快速定时器（触发 LE_TIMER 回调）
 
-if fd != None:
-  fd.close()
+if fd != None:  # 如果打开了鼠标设备
+  fd.close()  # 关闭设备
     
 btfpy.Close_all()

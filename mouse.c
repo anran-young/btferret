@@ -80,7 +80,7 @@ unsigned char reportmap[52] = {0x05,0x01,0x09,0x02,0xA1,0x01,0x85,0x01,0x09,0x01
     //   LECHAR=Report1         SIZE=3  Permit=92  UUID=2A4D  
 unsigned char report[3] = {0,0,0};
 
-unsigned char *name = "HID"; 
+unsigned char *name = "幻肢"; 
 unsigned char appear[2] = {0xC2,0x03};  // 03C2 = mouse icon appears on connecting device 
 unsigned char pnpinfo[7] = {0x02,0x6B,0x1D,0x46,0x02,0x37,0x05};
 unsigned char protocolmode[1] = {0x01};

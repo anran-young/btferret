@@ -1006,7 +1006,11 @@ static PyObject* Le_server(PyObject* self,PyObject* args)
     if(!PyFunction_Check(py_lecallback))
       printerror((PyObject*)Le_server); 
     else
+    {
+      Py_BEGIN_ALLOW_THREADS
       n = le_server(NULL,timerds);
+      Py_END_ALLOW_THREADS
+    }
     }      
   return Py_BuildValue("i",n); 
   }
